@@ -1,0 +1,11 @@
+{
+  "askToolkitResourcesVersion": "2020-04-15",
+  "profiles": {
+    "default": {
+      "skillId": "amzn1.ask.skill.98900801-6f4b-43d3-81a6-02609ecc0f32",
+      "skillMetadata": {
+        "src": "skill-package"
+      }
+    }
+  }
+}

@@ -1,0 +1,159 @@
+{
+    "type": "APL",
+    "token": "listImg",
+    "document": {
+        "type": "APL",
+        "version": "1.6",
+        "license": "Copyright 2021 Amazon.com, Inc. or its affiliates. All Rights Reserved.\nSPDX-License-Identifier: LicenseRef-.amazon.com.-AmznSL-1.0\nLicensed under the Amazon Software License  http://aws.amazon.com/asl/",
+        "theme": "dark",
+        "import": [
+            {
+                "name": "alexa-layouts",
+                "version": "1.3.0"
+            }
+        ],
+        "layouts": {
+            "AlexaImageList": {
+                "items": [
+                    {
+                        "type": "Container",
+                        "width": "100%",
+                        "height": "100%",
+                        "items": [
+                            {
+                                "type": "AlexaBackground",
+                                "backgroundImageSource": "${payload.imageListData.backgroundImage}"
+                            },
+                            {
+                                "type": "AlexaHeader",
+                                "headerTitle": "${payload.imageListData.title}",
+                                "headerBackButton": "${payload.imageListData.headerBackButton ? true : false}",
+                                "headerAttributionImage": "${payload.imageListData.logoUrl}",
+                                "headerSubtitle": "${payload.imageListData.subtitle}",
+                                "width": "100vw"
+                            },
+                            {
+                                "type": "Container",
+                                "height": "100vh",
+                                "justifyContent": "${(@viewportProfile == @hubRoundSmall || @viewportProfile == @hubLandscapeSmall || @viewportProfile == @tvLandscapeOverlay) ? 'start' : 'center'}",
+                                "top": "${@viewportProfile == @tvLandscapeOverlay ? '50dp' : 'auto'}",
+                                "width": "100%",
+                                "shrink": "1",
+                                "paddingBottom": "0",
+                                "items": [
+                                    {
+                                        "type": "Sequence",
+                                        "alignSelf": "center",
+                                        "data": "${payload.imageListData.listItems}",
+                                        "id": "list",
+                                        "scrollDirection": "horizontal",
+                                        "paddingLeft": "${@marginHorizontal - @spacingXSmall}",
+                                        "paddingRight": "${@marginHorizontal - @spacingXSmall}",
+                                        "width": "100%",
+                                        "height": "auto",
+                                        "shrink": "1",
+                                        "numbered": true,
+                                        "item": [
+                                            {
+                                                "type": "AlexaImageListItem",
+                                                "hideOrdinal": "${hideOrdinal}",
+                                                "primaryText": "${data.primaryText}",
+                                                "secondaryText": "${data.secondaryText}",
+                                                "tertiaryText": "${data.tertiaryText}",
+                                                "imageSource": "${data.imageUrl}",
+                                                "imageAspectRatio": "round",
+                                                "primaryAction": "${data.primaryAction}"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Container",
+                                "when": "${@viewportProfile != @hubRoundSmall}",
+                                "width": "100%",
+                                "height": "12%",
+                                "paddingLeft": "2vw",
+                                "paddingRight": "2vw",
+                                "direction": "row",
+                                "items": [
+                                    {
+                                        "type": "Text",
+                                        "width": "75%",
+                                        "text": "${payload.imageListData.hintText}",
+                                        "fontWeight": "100",
+                                        "fontSize": "3vw",
+                                        "textAlign": "left",
+                                        "textAlignVertical": "auto"
+                                    },
+                                    {
+                                        "type": "Image",
+                                        "height": "100%",
+                                        "source": "https://tech-alpha-sai.s3.amazonaws.com/images/mainImages/infosmart-logo.jpeg",
+                                        "align": "bottom",
+                                        "scale": "best-fit",
+                                        "grow": 1
+                                    }
+                                ],
+                                "alignItems": "center",
+                                "justifyContent": "spaceEvenly"
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        "mainTemplate": {
+            "parameters": [
+                "payload"
+            ],
+            "items": [
+                {
+                    "type": "AlexaImageList",
+                    "id": "plantList"
+                }
+            ]
+        }
+    },
+    "datasources": {
+        "imageListData": {
+            "type": "object",
+            "objectId": "imageListSample",
+            "backgroundImage": "https://d25vdjj6kk718x.cloudfront.net/bishop/bg_shopping_01.jpg",
+            "title": "LEADERSHIP",
+            "headerBackButton": true,
+            "listItems": [
+                {
+                    "primaryText": "Karen Cashion",
+                    "secondaryText": "CEO",
+                    "imageUrl": "https://tech-alpha-sai.s3.amazonaws.com/images/leadership/Karen%2BCashion%2B2020%2BHeadshot2.jpg",
+                    "primaryAction": [
+                        {
+                            "type": "SendEvent",
+                            "arguments": [
+                                "karenCashion"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "primaryText": "Felipe Smolka",
+                    "secondaryText": "Chairman",
+                    "imageUrl": "https://tech-alpha-sai.s3.amazonaws.com/images/leadership/Felipe-1-360x360.jpg",
+                    "primaryAction": [
+                        {
+                            "type": "SendEvent",
+                            "arguments": [
+                                "felipeSmolka"
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "logoUrl": "https://tech-alpha-sai.s3.amazonaws.com/images/mainImages/tech-alpha-logo.png",
+            "hintText": "Try, \"Alexa, Select one\""
+        }
+    },
+    "timeoutType": "SHORT",
+    "version": "1.6"
+}

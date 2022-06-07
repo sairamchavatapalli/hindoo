@@ -1,19 +1,10 @@
 {
     "interactionModel": {
         "languageModel": {
-            "invocationName": "test anand",
-            "modelConfiguration": {
-                "fallbackIntentSensitivity": {
-                    "level": "LOW"
-                }
-            },
+            "invocationName": "hindu temple",
             "intents": [
                 {
                     "name": "AMAZON.CancelIntent",
-                    "samples": []
-                },
-                {
-                    "name": "AMAZON.HelpIntent",
                     "samples": []
                 },
                 {
@@ -21,23 +12,7 @@
                     "samples": []
                 },
                 {
-                    "name": "AMAZON.NextIntent",
-                    "samples": []
-                },
-                {
-                    "name": "AMAZON.PreviousIntent",
-                    "samples": []
-                },
-                {
-                    "name": "AMAZON.PauseIntent",
-                    "samples": []
-                },
-                {
-                    "name": "AMAZON.ResumeIntent",
-                    "samples": []
-                },
-                {
-                    "name": "AMAZON.StartOverIntent",
+                    "name": "AMAZON.HelpIntent",
                     "samples": []
                 },
                 {
@@ -67,68 +42,10 @@
                         "go back",
                         "back to previous intent",
                         "previous intent",
-                        "return back"
-                    ]
-                },
-                {
-                    "name": "MainMenuIntent",
-                    "slots": [],
-                    "samples": [
-                        "back to main menu",
-                        "go to main menu",
-                        "show menu",
-                        "main menu"
-                    ]
-                },
-                {
-                    "name": "GetCertifiedIntent",
-                    "slots": [],
-                    "samples": [
-                        "get ceritied",
-                        "certification",
-                        "certified",
-                        "g. m. s. d. c. get certified",
-                        "g. m. s. d. c. certification",
-                        "g. m. s. d. c. certified",
-                        "how to get certification",
-                        "how to certifie",
-                        "i want to get certified",
-                        "certification process"
-                    ]
-                },
-                {
-                    "name": "TellAboutIntent",
-                    "slots": [
-                        {
-                            "name": "infoType",
-                            "type": "infoType"
-                        },
-                        {
-                            "name": "mbeName",
-                            "type": "mbeName"
-                        }
-                    ],
-                    "samples": [
-                        "display all the {mbeName}",
-                        "show me all the {mbeName}",
-                        "{mbeName}",
-                        "play {mbeName}",
-                        "show all {mbeName}",
-                        "open {mbeName}",
-                        "select {mbeName}",
-                        "open {infoType}",
-                        "choose {mbeName}",
-                        "show me more about {infoType}",
-                        "{infoType}",
-                        "{infoType} spot light",
-                        "show me all the {infoType}",
-                        "who are the {infoType} ",
-                        "show all {infoType}",
-                        "choose {infoType}",
-                        "select {infoType}",
-                        "can you give me more information about {infoType}",
-                        "give me more information on {infoType}",
-                        "tell me more about {infoType}"
+                        "back to previous screen",
+                        "go to previous page",
+                        "open past screen",
+                        "please go previous list"
                     ]
                 },
                 {
@@ -149,500 +66,187 @@
                     ]
                 },
                 {
-                    "name": "EventIntent",
-                    "slots": [
-                        {
-                            "name": "month",
-                            "type": "AMAZON.Month"
-                        },
-                        {
-                            "name": "date_ordinal",
-                            "type": "AMAZON.Ordinal"
-                        },
-                        {
-                            "name": "date_number",
-                            "type": "AMAZON.NUMBER"
-                        },
-                        {
-                            "name": "eventName",
-                            "type": "EVENTS"
-                        }
-                    ],
-                    "samples": [
-                        "calendar events",
-                        "calendar of events",
-                        "g. m. s. d. c. event",
-                        "g. m. s. d. c. events",
-                        "events",
-                        "show me events",
-                        "open g. m. s. d. c. events",
-                        "take to {eventName}",
-                        "{month} {date_number}",
-                        "{month} {date_ordinal}",
-                        "show more description about {eventName}",
-                        "tell me more about {eventName}",
-                        "open {eventName}",
-                        "select {eventName}",
-                        "choose {eventName}",
-                        "{eventName}",
-                        "{month}",
-                        "{date_ordinal}",
-                        "{date_number}",
-                        "what is on the {date_number}",
-                        "show me the event on {date_number}",
-                        "show me the information for {date_number}",
-                        "take me to the event that is taking place on the {date_number}",
-                        "what is the event on {date_number} about",
-                        "what event is taking place on {month} {date_ordinal}",
-                        "what event is on {month} {date_ordinal}",
-                        "what event is on {date_ordinal}",
-                        "what is the event on {date_ordinal} about",
-                        "take me to the event that is taking place on the {date_ordinal}",
-                        "show me the information for {date_ordinal}",
-                        "show me the description for {date_ordinal}",
-                        "tell me more about the event on {date_ordinal}",
-                        "take me to the event on {date_ordinal}",
-                        "show me the event on {date_ordinal}",
-                        "what is on the {date_ordinal}",
-                        "tell me about the event on {date_ordinal} {month}",
-                        "tell me about the event on {month} {date_ordinal}",
-                        "what is on {date_ordinal} {month}",
-                        "what is on {month} {date_ordinal}",
-                        "what is on {date_ordinal} of {month}",
-                        "show me the event on {month} {date_ordinal}"
-                    ]
-                },
-                {
-                    "name": "GmsdcTvIntent",
-                    "slots": [
-                        {
-                            "name": "video",
-                            "type": "VIDEOS"
-                        }
-                    ],
-                    "samples": [
-                        "what audio are available",
-                        "show me all audios",
-                        "show me available audios",
-                        "do you have any videos",
-                        "start audio {video}",
-                        "play audio {video}",
-                        "{video}",
-                        "g. m. s. d. c. videos",
-                        "show g. m. s. d. c. t.v",
-                        "g. m. s. d. c. spotlight",
-                        "g. m. s. d. c. spot light",
-                        "open g. m. s. d. c. t.v",
-                        "select G. M. S. D. C.  t.v.",
-                        "open G. M. S. D. C.  t.v.",
-                        "show all videos",
-                        "G. M. S. D. C. t.v.",
-                        "show me available videos",
-                        "open {video}",
-                        "start {video}",
-                        "play {video}"
-                    ]
-                },
-                {
-                    "name": "MoreIntent",
+                    "name": "MainMenuIntent",
                     "slots": [],
                     "samples": [
-                        "more audios",
-                        "more videos",
-                        "show more",
-                        "show more audios",
-                        "show more videos"
+                        "back to main menu",
+                        "go to main menu",
+                        "show menu",
+                        "main menu",
+                        "show main menu"
+                    ]
+                },
+                {
+                    "name": "VahanaSevaIntent",
+                    "slots": [],
+                    "samples": [
+                        "vahana seva",
+                        "tell about vahana seva",
+                        "what is vahana seva"
+                    ]
+                },
+                {
+                    "name": "ThisMonthEventsIntent",
+                    "slots": [],
+                    "samples": [
+                        "this month events",
+                        "month events",
+                        "current month events"
+                    ]
+                },
+                {
+                    "name": "SpecialEventsIntent",
+                    "slots": [],
+                    "samples": [
+                        "special events",
+                        "what are special events"
+                    ]
+                },
+                {
+                    "name": "festivalsIntent",
+                    "slots": [],
+                    "samples": [
+                        "festivals",
+                        "which festivals are going",
+                        "what are the festivals"
+                    ]
+                },
+                {
+                    "name": "sundayActivitiesIntent",
+                    "slots": [],
+                    "samples": [
+                        "sunday activities",
+                        "what are sunday activities"
+                    ]
+                },
+                {
+                    "name": "activityInfoIntent",
+                    "slots": [
+                        {
+                            "name": "activityName",
+                            "type": "activityName"
+                        }
+                    ],
+                    "samples": [
+                        "tell me more about {activityName}",
+                        "show me more about {activityName}",
+                        "{activityName}",
+                        "choose {activityName}",
+                        "select {activityName}"
+                    ]
+                },
+                {
+                    "name": "poojaMaterialsIntent",
+                    "slots": [],
+                    "samples": [
+                        "pooja materials",
+                        "show me pooja materials"
+                    ]
+                },
+                {
+                    "name": "facilityRentalIntent",
+                    "slots": [],
+                    "samples": [
+                        "facility rental",
+                        "facilities",
+                        "what facilities you are offering",
+                        "show me facilities"
+                    ]
+                },
+                {
+                    "name": "AboutUsIntent",
+                    "slots": [],
+                    "samples": [
+                        "show about us",
+                        "open about us",
+                        "about us",
+                        "tell about us"
                     ]
                 }
             ],
             "types": [
                 {
-                    "name": "infoType",
+                    "name": "activityName",
                     "values": [
                         {
                             "name": {
-                                "value": "mbe",
+                                "value": "balaviharRegistration",
                                 "synonyms": [
-                                    "mbe spotlight",
-                                    "mbe spot light",
-                                    "m. b. e. s",
-                                    "mbes",
-                                    "m. b. e. s.",
-                                    "mbe",
-                                    "m. b. e."
-                                ]
-                            }
-                        }
-                    ]
-                },
-                {
-                    "name": "mbeName",
-                    "values": [
-                        {
-                            "name": {
-                                "value": "ampcus"
-                            }
-                        },
-                        {
-                            "name": {
-                                "value": "avacend"
-                            }
-                        },
-                        {
-                            "name": {
-                                "value": "avionNetworks",
-                                "synonyms": [
-                                    "avion networks"
+                                    "Balavihar Registration",
+                                    "Balavihar"
                                 ]
                             }
                         },
                         {
                             "name": {
-                                "value": "ibex",
+                                "value": "balaviharRegistrationStudent",
                                 "synonyms": [
-                                    "i. b. e. x"
+                                    "Returning student",
+                                    "new sibling",
+                                    "Balavihar Registration Returning student new sibling"
                                 ]
                             }
                         },
                         {
                             "name": {
-                                "value": "infoSmart",
+                                "value": "balaviharAnnualDay",
                                 "synonyms": [
-                                    "info smart",
-                                    "infosmart",
-                                    "info smart technologies"
+                                    "Balavihar Annual day",
+                                    "Annual day"
                                 ]
                             }
                         },
                         {
                             "name": {
-                                "value": "pyramid"
-                            }
-                        },
-                        {
-                            "name": {
-                                "value": "vdart",
+                                "value": "balaviharDonations",
                                 "synonyms": [
-                                    "v dart",
-                                    "v. dart",
-                                    "v d. a. r. t.",
-                                    "v. d. a. r. t."
-                                ]
-                            }
-                        }
-                    ]
-                },
-                {
-                    "name": "EVENTS",
-                    "values": [
-                        {
-                            "name": {
-                                "value": "preApplicationInformationalSession",
-                                "synonyms": [
-                                    "pre application",
-                                    "ionformational session"
+                                    "Balavihar Donations Books and CDs",
+                                    "Balavihar Donations",
+                                    "Balavihar Books and CDs"
                                 ]
                             }
                         },
                         {
                             "name": {
-                                "value": "financialSummit",
+                                "value": "languageClasses",
                                 "synonyms": [
-                                    "financial summit"
+                                    "Language Classes"
                                 ]
                             }
                         },
                         {
                             "name": {
-                                "value": "newMBEOrientation",
+                                "value": "yogaClass",
                                 "synonyms": [
-                                    "new mbe orientation",
-                                    "mbe orientation"
+                                    "Yoga Class",
+                                    "yoga classes"
                                 ]
                             }
                         },
                         {
                             "name": {
-                                "value": "executiveBreakfastSeries",
+                                "value": "danceClasses",
                                 "synonyms": [
-                                    "breakfast series",
-                                    "executive breakfast"
+                                    "Dance Classes",
+                                    "Kuchipudi"
                                 ]
                             }
                         },
                         {
                             "name": {
-                                "value": "lunchLearn",
+                                "value": "musicInstrument",
                                 "synonyms": [
-                                    "lunch learn",
-                                    "lunch and learn"
+                                    "Music Instrument",
+                                    "Music Classes"
                                 ]
                             }
                         },
                         {
                             "name": {
-                                "value": "supplierDevelopmentLeadershipCouncil",
+                                "value": "summerTutoring",
                                 "synonyms": [
-                                    "supplier development leadership council",
-                                    "leadership council",
-                                    "development leadership council",
-                                    "supplier leadership council",
-                                    "development council",
-                                    "supplier council"
-                                ]
-                            }
-                        },
-                        {
-                            "name": {
-                                "value": "quarterlyBusinessOpportunityExchange",
-                                "synonyms": [
-                                    "quarterly business",
-                                    "business opportunity exchange",
-                                    "quarterly opportunity exchange",
-                                    "opportunity exchange"
-                                ]
-                            }
-                        },
-                        {
-                            "name": {
-                                "value": "reportingSessioncII",
-                                "synonyms": [
-                                    "reporting session two"
-                                ]
-                            }
-                        },
-                        {
-                            "name": {
-                                "value": "memorialDayObserved",
-                                "synonyms": [
-                                    "memorial day",
-                                    "memorial day observed"
-                                ]
-                            }
-                        },
-                        {
-                            "name": {
-                                "value": "monthlyReportingSessionMentorsandProteges",
-                                "synonyms": [
-                                    "monthly reporting",
-                                    "session mentors and proteges"
-                                ]
-                            }
-                        },
-                        {
-                            "name": {
-                                "value": "july4thObserved",
-                                "synonyms": [
-                                    "july 4th observed",
-                                    "july fourth observed"
-                                ]
-                            }
-                        },
-                        {
-                            "name": {
-                                "value": "virtualAfterHoursMentorsandProteges",
-                                "synonyms": [
-                                    "virtual after hours",
-                                    "virtual after"
-                                ]
-                            }
-                        },
-                        {
-                            "name": {
-                                "value": "spiritofAllianceAwards",
-                                "synonyms": [
-                                    "spiritof alliance awards",
-                                    "spirit of alliance",
-                                    "alliance awards"
-                                ]
-                            }
-                        },
-                        {
-                            "name": {
-                                "value": "laborDayObserved",
-                                "synonyms": [
-                                    "labor day Observed"
-                                ]
-                            }
-                        },
-                        {
-                            "name": {
-                                "value": "minorityBusinessOpportunityWeek",
-                                "synonyms": [
-                                    "minority business"
-                                ]
-                            }
-                        },
-                        {
-                            "name": {
-                                "value": "reportingSessionIV",
-                                "synonyms": [
-                                    "reporting session four"
-                                ]
-                            }
-                        },
-                        {
-                            "name": {
-                                "value": "virtualAfterHoursAlumniandProteges",
-                                "synonyms": [
-                                    "virtual after hours",
-                                    "alumni and proteges",
-                                    "alumni proteges"
-                                ]
-                            }
-                        },
-                        {
-                            "name": {
-                                "value": "veteransDay",
-                                "synonyms": [
-                                    "veterans day"
-                                ]
-                            }
-                        },
-                        {
-                            "name": {
-                                "value": "mastersoftheLinksGolfTournament",
-                                "synonyms": [
-                                    "masters of the Links",
-                                    "golf tournament"
-                                ]
-                            }
-                        },
-                        {
-                            "name": {
-                                "value": "reportingSessionV",
-                                "synonyms": [
-                                    "reporting session five",
-                                    "five Education forum"
-                                ]
-                            }
-                        },
-                        {
-                            "name": {
-                                "value": "thanksgivingHoliday",
-                                "synonyms": [
-                                    "thanks giving holiday"
-                                ]
-                            }
-                        },
-                        {
-                            "name": {
-                                "value": "gmsdcAnnualMeeting",
-                                "synonyms": [
-                                    "g. m. s. d. c. annual meeting",
-                                    "annual meeting"
-                                ]
-                            }
-                        },
-                        {
-                            "name": {
-                                "value": "mentorProtegeConnectionProgramGraduation",
-                                "synonyms": [
-                                    "mentor protege connection"
-                                ]
-                            }
-                        },
-                        {
-                            "name": {
-                                "value": "christmasHolidayWeek",
-                                "synonyms": [
-                                    "christmas Holiday"
-                                ]
-                            }
-                        }
-                    ]
-                },
-                {
-                    "name": "VIDEOS",
-                    "values": [
-                        {
-                            "name": {
-                                "value": "georgiaMentorProtegeConnection",
-                                "synonyms": [
-                                    "protege connection",
-                                    "georgia mentor",
-                                    "georgia mentor protege connection"
-                                ]
-                            }
-                        },
-                        {
-                            "name": {
-                                "value": "minoritySupplierDevelopmentCouncil",
-                                "synonyms": [
-                                    "supplier development douncil",
-                                    "georgia minority supplier",
-                                    "georgia minority supplier development council"
-                                ]
-                            }
-                        },
-                        {
-                            "name": {
-                                "value": "businessWithAtlantaBeltline",
-                                "synonyms": [
-                                    "business with atlanta Beltline",
-                                    "how to do business with atlanta Beltline"
-                                ]
-                            }
-                        },
-                        {
-                            "name": {
-                                "value": "businessWithEmoryUniversity",
-                                "synonyms": [
-                                    "business with emory university",
-                                    "how to do business with emory university"
-                                ]
-                            }
-                        },
-                        {
-                            "name": {
-                                "value": "businesswithFultonCounty",
-                                "synonyms": [
-                                    "business with fulton county",
-                                    "how to do business with fulton county"
-                                ]
-                            }
-                        },
-                        {
-                            "name": {
-                                "value": "businessWithSouthernCompany",
-                                "synonyms": [
-                                    "business with southern company",
-                                    "how to do business with southern company"
-                                ]
-                            }
-                        },
-                        {
-                            "name": {
-                                "value": "gradyHealthSystem",
-                                "synonyms": [
-                                    "grady health system",
-                                    "how to do business with grady health system"
-                                ]
-                            }
-                        },
-                        {
-                            "name": {
-                                "value": "businessWithTruist",
-                                "synonyms": [
-                                    "business with truist",
-                                    "how to do business with truist"
-                                ]
-                            }
-                        },
-                        {
-                            "name": {
-                                "value": "businessWithUps",
-                                "synonyms": [
-                                    "business with ups",
-                                    "how to do business with ups"
-                                ]
-                            }
-                        },
-                        {
-                            "name": {
-                                "value": "opportunityReimagined",
-                                "synonyms": [
-                                    "opportunity reimagined"
+                                    "Summer Tutoring",
+                                    "Summer Classes"
                                 ]
                             }
                         }

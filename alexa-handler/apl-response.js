@@ -2,6 +2,7 @@ const listTemplate = require('./templates/list-template.json');
 const pageTemplate = require('./templates/page-template.json');
 const textTemplate = require('./templates/text-template.json');
 const bodyTemplate = require('./templates/body-template.json');
+const listImgHorTemplate = require('./templates/list-img-horizontal.json')
 const gridTemplate = require('./templates/grid-template.json');
 const videoTemplate = require('./templates/video-template.json');
 
@@ -9,8 +10,9 @@ const { generatePageDs } = require('./data-sources/page-temp-ds');
 const { generateTextDs } = require('./data-sources/text-temp-ds');
 const { generateBodyDs } = require('./data-sources/body-temp-ds');
 const { generateListDs } = require('./data-sources/list-temp-ds');
+const { generateListImgHoriDs } = require('./data-sources/list-img-hor-temp-ds');
 const { generateGridDs } = require('./data-sources/grid-temp-ds');
-const { generateVideoDs } = require('./data-sources/video-temp-ds')
+const { generateVideoDs } = require('./data-sources/video-temp-ds');
 
 const buildPageRes = (responseBuilder, data, token = "launchToken") => {
     responseBuilder.addDirective({
@@ -43,6 +45,17 @@ const buildTextRes = (responseBuilder, data, token = "launchToken") => {
     })
 }
 
+const buildListImgHorRes = (responseBuilder, data, token = "listImg") => {
+    responseBuilder.addDirective({
+        type: 'Alexa.Presentation.APL.RenderDocument',
+        version: '1.6',
+        token: token,
+        document: listImgHorTemplate,
+        datasources: generateListImgHoriDs(data)
+    })
+}
+
+
 const buildListRes = (responseBuilder, data, token = "launchToken") => {
     responseBuilder.addDirective({
         type: 'Alexa.Presentation.APL.RenderDocument',
@@ -52,8 +65,8 @@ const buildListRes = (responseBuilder, data, token = "launchToken") => {
         datasources: generateListDs(data)
     }).addDirective({
         type: 'Alexa.Presentation.APL.ExecuteCommands',
-          token: token,
-          commands: [
+        token: token,
+        commands: [
             {
                 "type": "SpeakItem",
                 "componentId": "listTitleId",
@@ -66,8 +79,8 @@ const buildListRes = (responseBuilder, data, token = "launchToken") => {
                 "count": "${payload.listTemplate1ListData.properties.count}",
                 "start": 0
             }
-          ]
-    }) 
+        ]
+    })
 }
 
 const buildBodyRes = (responseBuilder, data, token = "launchToken") => {
@@ -113,5 +126,5 @@ const buildVideoRes = (responseBuilder, data, token = "videoplayer") => {
 
 
 module.exports = {
-    buildBodyRes, buildListRes, buildPageRes, buildTextRes, buildGridRes, buildVideoRes
+    buildBodyRes, buildListRes, buildPageRes, buildTextRes, buildGridRes, buildVideoRes, buildListImgHorRes
 }

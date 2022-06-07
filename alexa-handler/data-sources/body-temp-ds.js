@@ -1,6 +1,7 @@
-const generateBodyDs = ( data ) => {
+const generateBodyDs = (data) => {
     let hintText = '';
-    if(data.hintText) hintText = `Try, "Alexa, ${data.hintText}"`
+    let ssmlText = data.ssmlText || data.primaryText
+    if (data.hintText) hintText = `Try, "Alexa, ${data.hintText}"`
     let dataSources = {
         "bodyTemp2Data": {
             "type": "object",
@@ -36,23 +37,21 @@ const generateBodyDs = ( data ) => {
                     "text": data.primaryText || ""
                 }
             },
-            "properties":{
-                "text": "<speak>"+data.primaryText+"</speak>"
+            "properties": {
+                "text": "<speak>" + ssmlText + "</speak>"
             },
             "transformers": [{
                 "transformer": "ssmlToSpeech",
                 "inputPath": "text",
                 "outputName": "textToSpeech"
             }],
-            "logoUrl": data.logoUrl || "", 
-            "developedByText": data.developedByText || "",
-            "developedByUrl": data.developedByUrl || "",
-            "hintText": hintText 
+            // "logoUrl": "https://tech-alpha-sai.s3.amazonaws.com/images/mainImages/tech-alpha-logo.png",
+            "hintText": hintText
         }
     }
     return dataSources
 }
 
-module.exports = { 
+module.exports = {
     generateBodyDs
 }

@@ -29,6 +29,17 @@ const IntentRequestHandler = {
     }
 }
 
+const TouchIntentHandler = {
+    canHandle(handlerInput) {
+        return handlerInput.requestEnvelope.request.type === 'Alexa.Presentation.APL.UserEvent';
+    },
+    handle(handlerInput) {
+        let intent = Alexa.getRequestType(handlerInput.requestEnvelope)
+        return callAction(handlerInput, intent)
+    }
+};
+
+
 /* *
  * SessionEndedRequest notifies that a session was ended. This handler will be triggered when a currently open 
  * session is closed for one of the following reasons: 1) The user says "exit" or "quit". 2) The user does not 
@@ -74,6 +85,7 @@ let skill = Alexa.SkillBuilders.custom()
     .addRequestHandlers(
         LaunchRequestHandler,
         IntentRequestHandler,
+        TouchIntentHandler,
         SystemExceptionHandler,
         SessionEndedRequestHandler)
     .addErrorHandlers(

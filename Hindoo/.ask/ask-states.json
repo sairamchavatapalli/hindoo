@@ -1,0 +1,12 @@
+{
+  "askToolkitStatesVersion": "2020-04-15",
+  "profiles": {
+    "default": {
+      "skillId": "amzn1.ask.skill.98900801-6f4b-43d3-81a6-02609ecc0f32",
+      "skillMetadata": {
+        "eTag": "7e44812b891c8b9615deb97945fab05a",
+        "lastDeployHash": "uEAfUzM9BOt/2WLgJIrRsm35n0A="
+      }
+    }
+  }
+}
