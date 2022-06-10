@@ -9,6 +9,8 @@ const { RepeatHandler } = require('./repeat');
 const { AboutUsHandler } = require('./about-us');
 const { SpecialEventsHandler, } = require('./special-events');
 const { SundayActivitieInfoHandler, SundayActivitiesHandler, displayActivityInfo } = require('./sunday-activities');
+const { FacilityRentalHandler, FacilityRentalInfoHandler, displayRentalInfo } = require('./facility-rental');
+const { DonationHandler } = require('./donations');
 
 
 
@@ -16,4 +18,5 @@ const { SundayActivitieInfoHandler, SundayActivitiesHandler, displayActivityInfo
 module.exports = {
     LaunchHandler, NoHandler, MainMenuHandler, VahanaSevaHandler, CancelAndStopHandler, FallbackHandler,
     HelpHandler, RepeatHandler, AboutUsHandler, SpecialEventsHandler, SundayActivitieInfoHandler, SundayActivitiesHandler, displayActivityInfo
+    , FacilityRentalHandler, FacilityRentalInfoHandler, displayRentalInfo, DonationHandler
 }

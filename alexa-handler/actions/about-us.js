@@ -16,13 +16,13 @@ const AboutUsHandler = (handlerInput) => {
     let listItems = []
     let speechText = text + `<break time = '0.15s'/>`
 
-    aboutUsData.list.forEach( (item, i) => {
-        if(i === length - 1) speechText += `and ${item.name}.`;
+    aboutUsData.list.forEach((item, i) => {
+        if (i === length - 1) speechText += `and ${item.name}.`;
         else speechText += `${item.name}, `;
 
         listItems.push({
-            ordinalNumber: i+1,
-            primaryText: "<speak>"+item.name+"</speak>",
+            ordinalNumber: i + 1,
+            primaryText: "<speak>" + item.name + "</speak>",
             primaryAction: [
                 {
                     "type": "SendEvent",
@@ -32,14 +32,14 @@ const AboutUsHandler = (handlerInput) => {
         })
     })
 
-    if(handlerInput.hasAplSupport){
+    if (handlerInput.hasAplSupport) {
 
         let data = {
             title: aboutUsData.title,
-            hintText: 'Select one',
-            backgroundImage : "https://tech-alpha-sai.s3.amazonaws.com/images/bgImages/about-us-bg.jfif",
+            hintText: aboutUsData.list[0].name,
+            backgroundImage: "https://tech-alpha-sai.s3.amazonaws.com/images/bgImages/about-us-bg.jfif",
             listItems,
-            headerBackButton: true,
+            // headerBackButton: true,
             count: listItems.length,
             listTitle: text
         }
@@ -56,11 +56,11 @@ const AboutUsHandler = (handlerInput) => {
     attributesManager.setSessionAttributes(sessionAttributes)
 
     return responseBuilder
-            .speak(speechText)
-            .reprompt(repromptText)
-            .getResponse()
+        .speak(speechText)
+        .reprompt(repromptText)
+        .getResponse()
 }
 
-module.exports = { 
-    AboutUsHandler 
+module.exports = {
+    AboutUsHandler
 }

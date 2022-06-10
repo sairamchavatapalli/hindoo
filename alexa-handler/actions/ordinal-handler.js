@@ -7,6 +7,9 @@ const menuOrdinal = (handlerInput, number) => {
   if (number === 0) return intents.VahanaSevaHandler(handlerInput)
   else if (number === 2) return intents.SpecialEventsHandler(handlerInput)
   else if (number === 4) return intents.SundayActivitiesHandler(handlerInput)
+  else if (number === 6) return intents.FacilityRentalHandler(handlerInput)
+  else if (number === 7) return intents.DonationHandler(handlerInput)
+  else if (number === 8) return intents.AboutUsHandler(handlerInput)
 
   return responseBuilder
     .speak(speechText)
@@ -41,14 +44,13 @@ const activityOrdinal = (handlerInput, number) => {
     .reprompt(speechText)
     .getResponse();
 }
-
-const faqOrdinal = (handlerInput, number) => {
+const facilityOrdinal = (handlerInput, number) => {
   const { responseBuilder } = handlerInput;
   let speechText = `Sorry, invalid option. Please choose valid option or say "help" for help`;
-  let faqList = GC.DATA.FAQ.list
+  let facilityList = GC.DATA.FACILITY_RENTAL.list
 
-  let answerFound = faqList[number];
-  if (answerFound) return intents.displayFaqAnswersHandler(handlerInput, answerFound.id)
+  let facility = facilityList[number];
+  if (facility) return intents.displayRentalInfo(handlerInput, facility.id)
 
   return responseBuilder
     .speak(speechText)
@@ -56,18 +58,7 @@ const faqOrdinal = (handlerInput, number) => {
     .getResponse();
 }
 
-const sponsorShipOrdinal = (handlerInput, number) => {
-  const { responseBuilder } = handlerInput;
-  let speechText = `Sorry, invalid option. Please choose valid option or say "help" for help`;
-  if (number === 0) return intents.CurrentSponsorsHandler(handlerInput)
-  else if (number === 1) return intents.SponsorshipOptionsHandler(handlerInput)
-  else if (number === 2) return intents.BecomeSponsorHandler(handlerInput)
 
-  return responseBuilder
-    .speak(speechText)
-    .reprompt(speechText)
-    .getResponse();
-}
 
 const OrdinalHandler = (handlerInput) => {
   const { requestEnvelope, responseBuilder, attributesManager, Alexa } = handlerInput;
@@ -84,8 +75,8 @@ const OrdinalHandler = (handlerInput) => {
     if (curContext === GC.CONTEXTS.MENU_ITEM) return menuOrdinal(handlerInput, indexVal);
     else if (curContext === GC.CONTEXTS.ABOUT_US) return aboutUsOrdinal(handlerInput, indexVal);
     else if (curContext === GC.CONTEXTS.SUNDAY_ACTIVITIES) return activityOrdinal(handlerInput, indexVal);
-    else if (curContext === GC.CONTEXTS.SPONSORS_LIST) return sponsorShipOrdinal(handlerInput, indexVal)
-    else if (curContext === GC.CONTEXTS.FAQ_LIST) return faqOrdinal(handlerInput, indexVal)
+    else if (curContext === GC.CONTEXTS.FACILITY_RENTAL) return facilityOrdinal(handlerInput, indexVal);
+
   }
 
   return responseBuilder

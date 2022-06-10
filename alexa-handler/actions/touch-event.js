@@ -17,7 +17,7 @@ const TouchHandler = (handlerInput) => {
     // Test Simulator is sending JSON while device will send String
     try { argument = JSON.parse(argument); } catch (e) { }
 
-    console.log('Touch event arguments: ' + JSON.stringify(argument));
+    console.log('Touch event arguments: ' + JSON.stringify(argument), contexts);
 
     if (argument === "goBack") return GoBackHandler(handlerInput, arguments)
     else if (contexts.length > 0) {
@@ -26,9 +26,15 @@ const TouchHandler = (handlerInput) => {
             if (argument === "vahanaSeva") return intents.VahanaSevaHandler(handlerInput)
             else if (argument === "specialEvents") return intents.SpecialEventsHandler(handlerInput)
             else if (argument === "sundayActivities") return intents.SundayActivitiesHandler(handlerInput)
+            else if (argument === "facilityRental") return intents.FacilityRentalHandler(handlerInput)
+            else if (argument === "donation") return intents.DonationHandler(handlerInput)
+            else if (argument === "aboutUs") return intents.AboutUsHandler(handlerInput)
         }
         else if (curContext === GC.CONTEXTS.SUNDAY_ACTIVITIES) {
             return intents.displayActivityInfo(handlerInput, argument)
+        }
+        else if (curContext === GC.CONTEXTS.FACILITY_RENTAL) {
+            return intents.displayRentalInfo(handlerInput, argument)
         }
     }
 

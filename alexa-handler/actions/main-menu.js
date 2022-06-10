@@ -36,7 +36,7 @@ const MainMenuHandler = (handlerInput) => {
 
         let data = {
             title: menuData.title,
-            hintText: 'Go back',
+            hintText: menuData.list[0].name,
             backgroundImage: "https://hindoo.s3.amazonaws.com/images/inro-bg1.jpg",
             listItems,
             count: listItems.length,

@@ -11,7 +11,9 @@ const GoBackHandler = (handlerInput, arguments) => {
 
     if (contexts.length > 0) {
         let curContext = contexts[0];
-        if (curContext === GC.CONTEXTS.SHOW_VAHANA_SEVA) return intents.MainMenuHandler(handlerInput);
+        if (curContext === GC.CONTEXTS.SHOW_VAHANA_SEVA || curContext === GC.CONTEXTS.SPECIAL_EVENTS || curContext === GC.CONTEXTS.SUNDAY_ACTIVITIES || curContext === GC.CONTEXTS.FACILITY_RENTAL || curContext === GC.CONTEXTS.DONATIONS || curContext === GC.CONTEXTS.ABOUT_US) return intents.MainMenuHandler(handlerInput);
+        else if (curContext === GC.CONTEXTS.ACTIVITY_INFO) return intents.SundayActivitiesHandler(handlerInput);
+        else if (curContext === GC.CONTEXTS.FACILITY_INFO) return intents.FacilityRentalHandler(handlerInput);
 
     }
 

@@ -37,7 +37,7 @@ const SundayActivitiesHandler = (handlerInput) => {
 
         let data = {
             title: sundayActivitiesData.title,
-            hintText: 'Go back',
+            hintText: sundayActivitiesData.list[0].name,
             backgroundImage: "https://hindoo.s3.amazonaws.com/images/inro-bg1.jpg",
             listItems,
             count: listItems.length,
@@ -55,8 +55,7 @@ const SundayActivitiesHandler = (handlerInput) => {
     sessionAttributes.repeatSpeech = speechText
 
     attributesManager.setSessionAttributes(sessionAttributes)
-    console.log('speechText', speechText)
-    console.log('repromptText', repromptText)
+
 
     return responseBuilder
         .speak(speechText)
@@ -95,8 +94,8 @@ const displayActivityInfo = (handlerInput, activityName) => {
     let activityFound = activityData.find(data => data.id === activityName);
     if (!activityFound) speechText = `Sorry, ${activityName} is not found. Please try say sunday activities to see the activites` + repromptText
     else {
-        const htmlText = `The cost for ${activityFound.name} is ${activityFound.cost}. To enroll please visit https://www.hindutempleofatlanta.com/pages/sundayactivities. For enquiries, please contact ${activityFound.contact} on ${activityFound.email}`
-        const ssmlText = `The cost for ${activityFound.name} is ${activityFound.cost}. To enroll please visit  <sub alias="hindutempleofatlanta.org slash pages slash sunday activities">https://hindutempleofatlanta.org/pages/sundayactivities</sub>. For enquiries, please contact ${activityFound.contact} on ${activityFound.email}`
+        const htmlText = `The cost for ${activityFound.name} is ${activityFound.cost}. <br><br> To enroll please visit https://hindutempleofatlanta.com/pages/sundayactivities. <br><br> For enquiries, please contact ${activityFound.contact} on ${activityFound.email}`
+        const ssmlText = `The cost for ${activityFound.name} is ${activityFound.cost}. To enroll please visit  <sub alias="hindutempleofatlanta.com slash pages slash sunday activities">https://hindutempleofatlanta.com/pages/sundayactivities</sub>. For enquiries, please contact ${activityFound.contact} on ${activityFound.email}`
         if (handlerInput.hasAplSupport) {
 
             let data = {

@@ -103,16 +103,14 @@
                     ]
                 },
                 {
-                    "name": "festivalsIntent",
+                    "name": "PanchangIntent",
                     "slots": [],
                     "samples": [
-                        "festivals",
-                        "which festivals are going",
-                        "what are the festivals"
+                        "panchang"
                     ]
                 },
                 {
-                    "name": "sundayActivitiesIntent",
+                    "name": "SundayActivitiesIntent",
                     "slots": [],
                     "samples": [
                         "sunday activities",
@@ -120,7 +118,7 @@
                     ]
                 },
                 {
-                    "name": "activityInfoIntent",
+                    "name": "ActivityInfoIntent",
                     "slots": [
                         {
                             "name": "activityName",
@@ -136,7 +134,7 @@
                     ]
                 },
                 {
-                    "name": "poojaMaterialsIntent",
+                    "name": "PoojaMaterialsIntent",
                     "slots": [],
                     "samples": [
                         "pooja materials",
@@ -144,13 +142,41 @@
                     ]
                 },
                 {
-                    "name": "facilityRentalIntent",
+                    "name": "FacilityRentalIntent",
                     "slots": [],
                     "samples": [
                         "facility rental",
                         "facilities",
                         "what facilities you are offering",
-                        "show me facilities"
+                        "show me facilities",
+                        "what kind of facilities are there"
+                    ]
+                },
+                {
+                    "name": "FacilityRentalInfoIntent",
+                    "slots": [
+                        {
+                            "name": "facilityName",
+                            "type": "facilityName"
+                        }
+                    ],
+                    "samples": [
+                        "tell me more about {facilityName}",
+                        "show me more about {facilityName}",
+                        "{facilityName}",
+                        "choose {facilityName}",
+                        "select {facilityName}"
+                    ]
+                },
+                {
+                    "name": "DonationIntent",
+                    "slots": [],
+                    "samples": [
+                        "donate",
+                        "what are the donations",
+                        "types of donations",
+                        "how to donate",
+                        "show me donations"
                     ]
                 },
                 {
@@ -161,6 +187,35 @@
                         "open about us",
                         "about us",
                         "tell about us"
+                    ]
+                },
+                {
+                    "name": "DeitiesIntent",
+                    "slots": [],
+                    "samples": [
+                        "deities",
+                        "how many deities there",
+                        "tell about deitites",
+                        "who are thre in the temple",
+                        "which gods are there in the temple"
+                    ]
+                },
+                {
+                    "name": "CommitteeIntent",
+                    "slots": [],
+                    "samples": [
+                        "committee",
+                        "what are the committes there",
+                        "tell about your trustess",
+                        "trusts"
+                    ]
+                },
+                {
+                    "name": "PriestsIntent",
+                    "slots": [],
+                    "samples": [
+                        "tell about priests",
+                        "priests"
                     ]
                 }
             ],
@@ -203,6 +258,89 @@
                                     "Balavihar Donations Books and CDs",
                                     "Balavihar Donations",
                                     "Balavihar Books and CDs"
+                                ]
+                            }
+                        },
+                        {
+                            "name": {
+                                "value": "languageClasses",
+                                "synonyms": [
+                                    "Language Classes"
+                                ]
+                            }
+                        },
+                        {
+                            "name": {
+                                "value": "yogaClass",
+                                "synonyms": [
+                                    "Yoga Class",
+                                    "yoga classes"
+                                ]
+                            }
+                        },
+                        {
+                            "name": {
+                                "value": "danceClasses",
+                                "synonyms": [
+                                    "Dance Classes",
+                                    "Kuchipudi"
+                                ]
+                            }
+                        },
+                        {
+                            "name": {
+                                "value": "musicInstrument",
+                                "synonyms": [
+                                    "Music Instrument",
+                                    "Music Classes"
+                                ]
+                            }
+                        },
+                        {
+                            "name": {
+                                "value": "summerTutoring",
+                                "synonyms": [
+                                    "Summer Tutoring",
+                                    "Summer Classes"
+                                ]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "name": "facilityName",
+                    "values": [
+                        {
+                            "name": {
+                                "value": "mahathiAuditorium",
+                                "synonyms": [
+                                    "mahathi auditorium",
+                                    "mahathi"
+                                ]
+                            }
+                        },
+                        {
+                            "name": {
+                                "value": "akshayaHall",
+                                "synonyms": [
+                                    "akshaya hall",
+                                    "akshaya"
+                                ]
+                            }
+                        },
+                        {
+                            "name": {
+                                "value": "nityaKalyani",
+                                "synonyms": [
+                                    "nitya kalyani"
+                                ]
+                            }
+                        },
+                        {
+                            "name": {
+                                "value": "yagashala",
+                                "synonyms": [
+                                    "yagashala"
                                 ]
                             }
                         },

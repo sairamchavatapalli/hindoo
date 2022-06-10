@@ -5,7 +5,11 @@
     "SHOW_VAHANA_SEVA": "show-vahana-seva",
     "SPECIAL_EVENTS": "special-events",
     "SUNDAY_ACTIVITIES": "sunday-activities",
-    "ACTIVITY_INFO": "activity-info"
+    "ACTIVITY_INFO": "activity-info",
+    "FACILITY_RENTAL": "facility-rental",
+    "FACILITY_INFO": "facility-info",
+    "DONATIONS": "donations",
+    "ABOUT_US": "about-us"
   },
   "DATA": {
     "MENU_DATA": {
@@ -24,8 +28,8 @@
           "id": "specialEvents"
         },
         {
-          "name": "Festivals",
-          "id": "festivals"
+          "name": "Panchang",
+          "id": "panchang"
         },
         {
           "name": "Sunday Activities",
@@ -40,6 +44,10 @@
           "id": "facilityRental"
         },
         {
+          "name": "Donation",
+          "id": "donation"
+        },
+        {
           "name": "About Us",
           "id": "aboutUs"
         }
@@ -49,31 +57,22 @@
       "title": "SPECIAL EVENTS",
       "list": [
         {
-          "name": "Ageing Gracefully - Monthly Health Camp",
+          "name": "Ageing Gracefully Monthly Health Camp",
           "id": "ageingGracefully",
           "type": "1st Saturday of every month",
-          "imageUrl": "https://hindoo.s3.amazonaws.com/images/AgeingGracefully.jpg",
-          "short_text": "Karen Cashion is CEO of Tech Alpharetta, which was created by the City of Alpharetta in 2012 and is now a 501(c)6 nonprofit organization.",
-          "htmlText": "Karen Cashion is CEO of Tech Alpharetta, which was created by the City of Alpharetta in 2012 and is now a 501(c)6 nonprofit organization. <br><br> Karen is also the founder, Chairperson, and past president of the Greater Alpharetta Tech Network (“GATN”), also a 501(c)6 organization, which she formed in 2013 in order to provide the Greater Alpharetta technology community with a locally-based technology organization whose mission was to connect technology executives through tech thought leadership, educational, and networking events. GATN merged into Tech Alpharetta as of January 1, 2018. <br><br> Karen is an attorney with twenty years of experience as a commercial litigator and corporate technology lawyer. Karen began her career at Simpson Thacher & Bartlett in New York City, and in addition to law firm practice, has served as Assistant General Counsel for EarthLink and Legal Counsel, Global Technology for Travelport, LP in Atlanta. <br><br> Karen received her J.D. with high honors from Duke University School of Law, where she served as Senior Editor of the Law; Contemporary Problems Journal. Karen received her Bachelor of Arts degree, summa cum laude, from Emory University, where she graduated Phi Beta Kappa.",
-          "ssmlText": "Karen Cashion is CEO of Tech Alpharetta, which was created by the City of Alpharetta in 2012 and is now a 501(c)6 nonprofit organization. Karen is also the founder, Chairperson, and past president of the Greater Alpharetta Tech Network (“GATN”), also a 501(c)6 organization, which she formed in 2013 in order to provide the Greater Alpharetta technology community with a locally-based technology organization whose mission was to connect technology executives through tech thought leadership, educational, and networking events. GATN merged into Tech Alpharetta as of January 1, 2018. Karen is an attorney with twenty years of experience as a commercial litigator and corporate technology lawyer. Karen began her career at Simpson Thacher and Bartlett in New York City, and in addition to law firm practice, has served as Assistant General Counsel for EarthLink and Legal Counsel, Global Technology for Travelport, LP in Atlanta. Karen received her J.D. with high honors from Duke University School of Law, where she served as Senior Editor of the Law and Contemporary Problems Journal. Karen received her Bachelor of Arts degree, summa cum laude, from Emory University, where she graduated Phi Beta Kappa."
+          "imageUrl": "https://hindoo.s3.amazonaws.com/images/AgeingGracefully.jpg"
         },
         {
           "name": "Varalakshmi Vratam",
           "id": "varalakshmiVratam",
           "type": "August 5, 2022",
-          "imageUrl": "https://hindoo.s3.amazonaws.com/images/Pavithrotsavam.jpg",
-          "short_text": "Felipe Smolka, Chairman of the Board of Tech Alpharetta and EVP and Transformation Officer of LeasePlan USA",
-          "htmlText": "Felipe brings over 20 years of experience in go-to-market strategy, marketing and product innovation. Felipe has been a leader in Digital Transformation, focusing on bridging the best customer experience with the high automation levels to create a sustainable competitive advantage. His career has pivoted around different cutting-edge technologies to solve business challenges. Felipe has a passion for connected cars and the connected world at large. Felipe is an expert and a thought leader in the Automotive industry. <br><br> Currently, Felipe serves LeasePlan USA as their EVP Digital Transformation Officer leading the entity transformation strategy and the next chapter of the company’s growth. LeasePlan is one of the world’s leading fleet management and driver mobility companies, with 2.0 million vehicles under management in over 30 countries. <br><br> Felipe is an Electrical Engineer holding an MBA from Emory Goizueta Business School, where he graduated with honors. Fluent in English, Portuguese and Spanish.",
-          "ssmlText": "Felipe brings over 20 years of experience in go-to-market strategy, marketing and product innovation. Felipe has been a leader in Digital Transformation, focusing on bridging the best customer experience with the high automation levels to create a sustainable competitive advantage. His career has pivoted around different cutting-edge technologies to solve business challenges. Felipe has a passion for connected cars and the connected world at large. Felipe is an expert and a thought leader in the Automotive industry. Currently, Felipe serves LeasePlan USA as their EVP Digital Transformation Officer leading the entity transformation strategy and the next chapter of the company’s growth. LeasePlan is one of the world’s leading fleet management and driver mobility companies, with 2.0 million vehicles under management in over 30 countries. Felipe is an Electrical Engineer holding an MBA from Emory Goizueta Business School, where he graduated with honors. Fluent in English, Portuguese and Spanish."
+          "imageUrl": "https://hindoo.s3.amazonaws.com/images/Pavithrotsavam.jpg"
         },
         {
           "name": "Pavithrotsavam",
           "id": "pavithrotsavam",
           "type": "September 6 - 9, 2022",
-          "imageUrl": "https://hindoo.s3.amazonaws.com/images/varalakshmi-vratam.jpg",
-          "short_text": "Felipe Smolka, Chairman of the Board of Tech Alpharetta and EVP and Transformation Officer of LeasePlan USA",
-          "htmlText": "Felipe brings over 20 years of experience in go-to-market strategy, marketing and product innovation. Felipe has been a leader in Digital Transformation, focusing on bridging the best customer experience with the high automation levels to create a sustainable competitive advantage. His career has pivoted around different cutting-edge technologies to solve business challenges. Felipe has a passion for connected cars and the connected world at large. Felipe is an expert and a thought leader in the Automotive industry. <br><br> Currently, Felipe serves LeasePlan USA as their EVP Digital Transformation Officer leading the entity transformation strategy and the next chapter of the company’s growth. LeasePlan is one of the world’s leading fleet management and driver mobility companies, with 2.0 million vehicles under management in over 30 countries. <br><br> Felipe is an Electrical Engineer holding an MBA from Emory Goizueta Business School, where he graduated with honors. Fluent in English, Portuguese and Spanish.",
-          "ssmlText": "Felipe brings over 20 years of experience in go-to-market strategy, marketing and product innovation. Felipe has been a leader in Digital Transformation, focusing on bridging the best customer experience with the high automation levels to create a sustainable competitive advantage. His career has pivoted around different cutting-edge technologies to solve business challenges. Felipe has a passion for connected cars and the connected world at large. Felipe is an expert and a thought leader in the Automotive industry. Currently, Felipe serves LeasePlan USA as their EVP Digital Transformation Officer leading the entity transformation strategy and the next chapter of the company’s growth. LeasePlan is one of the world’s leading fleet management and driver mobility companies, with 2.0 million vehicles under management in over 30 countries. Felipe is an Electrical Engineer holding an MBA from Emory Goizueta Business School, where he graduated with honors. Fluent in English, Portuguese and Spanish."
+          "imageUrl": "https://hindoo.s3.amazonaws.com/images/varalakshmi-vratam.jpg"
         }
       ]
     },
@@ -89,7 +88,7 @@
           "cost": "225$"
         },
         {
-          "name": "Balavihar Registration - Returning student+new sibling",
+          "name": "Balavihar Registration Returning student new sibling",
           "id": "balaviharRegistrationStudent",
           "activity": "Balavihar",
           "contact": "Anu Nathan",
@@ -105,7 +104,7 @@
           "cost": "$1"
         },
         {
-          "name": "Balavihar Donations - Books and CDs",
+          "name": "Balavihar Donations Books and CDs",
           "id": "balaviharDonations",
           "activity": "Balavihar",
           "contact": "Sundaresan Jayaraman",
@@ -137,7 +136,7 @@
           "cost": "1$"
         },
         {
-          "name": "Music - Instrument",
+          "name": "Music Instrument",
           "id": "musicInstrument",
           "activity": "Balavihar",
           "contact": "Sundaresan Jayaraman",
@@ -151,6 +150,81 @@
           "contact": "Sundaresan Jayaraman",
           "email": "sundaresan.home@gmail.com",
           "cost": "1$"
+        }
+      ]
+    },
+    "FACILITY_RENTAL": {
+      "title": "FACILITY RENTAL",
+      "list": [
+        {
+          "name": "Mahathi Auditorium",
+          "id": "mahathiAuditorium",
+          "speechText": "Mahathi is located at the lower level of the Vishnu Alayam. It is ideal for weddings, arangrentram or ranga pravesham, muscal events etc.. It can host up to 350 guests. It has a stage with lighting and sound systems installed and has attached dressing room (green room). Food and beverages are not permitted. However, you can utilize the Prasada Griha and Akshaya Hall for dining.",
+          "email": "HTAEventCoordiator@HinduTempleofAtlanta.org"
+        },
+        {
+          "name": "Akshaya Hall",
+          "id": "akshayaHall",
+          "speechText": "Akshaya Hall is located behind the Vishnu Alayam. It is ideal for events and dining and can host up to 350 guests. It has lighting and sound systems installed with attached room for storge. Only event hall where food and beverages are permitted apart from the Prasada Griha.",
+          "email": "HTAEventCoordiator@HinduTempleofAtlanta.org"
+        },
+        {
+          "name": "Nitya Kalyani",
+          "id": "nityaKalyani",
+          "speechText": "Nitya Kalyani is an humble addition located in front of the Yagashala. It went thru some facelift renovations recently, making it ideal for outdoor events. Like Mahathi, Nitya Kalyani also boasts of stage with sound and projecting televisions. Fans or mushroom space heaters can be rented as needed for additional charge making the space - all seasonal. Food and beverages are not permitted. However, you can utilize the Prasada Griha and Akshaya Hall for dining.",
+          "email": "HTAEventCoordiator@HinduTempleofAtlanta.org"
+        },
+        {
+          "name": "Yagashala",
+          "id": "yagashala",
+          "speechText": "Yagashala is ideal for a small gathering up to 25 guests. It is sandwiched between the parking lot and the Shiva Alayam.",
+          "email": "HTAEventCoordiator@HinduTempleofAtlanta.org"
+        }
+      ]
+    },
+    "DONATIONS": {
+      "title": "DONATE",
+      "list": [
+        {
+          "name": "General Donation",
+          "id": "generalDonation",
+          "cost": "from $11",
+          "imageUrl": "https://hindoo.s3.amazonaws.com/images/donation1.jpg"
+        },
+        {
+          "name": "Scholarship Donation",
+          "id": "scholarshipDonation",
+          "cost": "$100",
+          "imageUrl": "https://hindoo.s3.amazonaws.com/images/donation2.jpg"
+        },
+        {
+          "name": "Prasada Griha Annadanam",
+          "id": "prasadaGriha",
+          "cost": "from $1",
+          "imageUrl": "https://hindoo.s3.amazonaws.com/images/donation1.jpg"
+        },
+        {
+          "name": "Priest Dakshina",
+          "id": "priestDakshina",
+          "cost": "from $51",
+          "imageUrl": "https://hindoo.s3.amazonaws.com/images/donation2.jpg"
+        }
+      ]
+    },
+    "ABOUT_US": {
+      "title": "ABOUT US",
+      "list": [
+        {
+          "name": "Deities",
+          "id": "deities"
+        },
+        {
+          "name": "Committee",
+          "id": "committee"
+        },
+        {
+          "name": "Priests",
+          "id": "priests"
         }
       ]
     }

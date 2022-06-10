@@ -8,10 +8,10 @@ const VahanaSevaHandler = (handlerInput) => {
 
     let contexts = sessionAttributes.contexts || []
 
-    let text = `Vahana Seva is an integral part of the celebrations of Brahmotsavam for Sri Venkateswara, Lord Shiva and on certain special occasions like Shree Seeta Rama Kalyanam, Ganesha Chaturdhi etc.This is an unique opportunity for Vahana sponsors to avail the honor and blessings during the day of their Vahana Seva. This special privilege will be received by all sponsors every year during Brahmotsavam celebrations for lifetime.
-    If you would like to sponsor please visit on our website on https://hindutempleofatlanta.org/pages/vahana-seva.`
+    let text = `Vahana Seva is an integral part of the celebrations of Brahmotsavam for Sri Venkateswara, Lord Shiva and on certain special occasions like Shree Seeta Rama Kalyanam, Ganesha Chaturdhi etc.. This is an unique opportunity for Vahana sponsors to avail the honor and blessings during the day of their Vahana Seva. This special privilege will be received by all sponsors every year during Brahmotsavam celebrations for lifetime.
+    If you would like to sponsor please visit on our website on https://hindutempleofatlanta.com/pages/vahana-seva.`
 
-    let speechText = `Vahana Seva is an integral part of the celebrations of Brahmotsavam for Sri Venkateswara, Lord Shiva and on certain special occasions like Shree Seeta Rama Kalyanam, Ganesha Chaturdhi etc.This is an unique opportunity for Vahana sponsors to avail the honor and blessings during the day of their Vahana Seva. This special privilege will be received by all sponsors every year during Brahmotsavam celebrations for lifetime. If you would like to sponsor please visit on our website on <sub alias="hindutempleofatlanta.org slash pages slash vahana-seva">https://hindutempleofatlanta.org/pages/vahana-seva</sub>.`
+    let speechText = `Vahana Seva is an integral part of the celebrations of Brahmotsavam for Sri Venkateswara, Lord Shiva and on certain special occasions like Shree Seeta Rama Kalyanam, Ganesha Chaturdhi etc.. This is an unique opportunity for Vahana sponsors to avail the honor and blessings during the day of their Vahana Seva. This special privilege will be received by all sponsors every year during Brahmotsavam celebrations for lifetime. If you would like to sponsor please visit on our website on <sub alias="hindutempleofatlanta.com slash pages slash vahana-seva">https://hindutempleofatlanta.com/pages/vahana-seva</sub>.`
 
     let repromptText = " What else i can do now?";
 

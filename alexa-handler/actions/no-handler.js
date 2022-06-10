@@ -7,18 +7,17 @@ const NoHandler = (handlerInput) => {
     let sessionAttributes = attributesManager.getSessionAttributes();
     let contexts = sessionAttributes.contexts || []
 
-    let speechText = `Sorry, I didn't get that can you repharse that!`;
+    let speechText = `Thank you for using hindu temple of atlanta. Have a great day!`;
 
-    if(contexts.length > 0){
-        let curContext = contexts[0];
-        if( curContext === GC.CONTEXTS.SHOW_MENU) speechText = 'What else i can do for you?'
-    }
+    // if (contexts.length > 0) {
+    //     let curContext = contexts[0];
+    //     if (curContext === GC.CONTEXTS.SHOW_MENU) speechText = 'What else i can do for you?'
+    // }
 
     return responseBuilder
-            .speak(speechText)
-            .reprompt(speechText)
-            .getResponse()
-
+        .speak(speechText)
+        .withShouldEndSession(true)
+        .getResponse();
 }
 
 module.exports = {
