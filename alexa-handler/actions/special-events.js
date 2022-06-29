@@ -25,6 +25,7 @@ const SpecialEventsHandler = (handlerInput) => {
             primaryText: item.name,
             secondaryText: item.type,
             imageUrl: item.imageUrl,
+            imageAspectRatio: 'standard_landscape'
             // primaryAction: [
             //     {
             //         "type": "SendEvent",
@@ -43,6 +44,7 @@ const SpecialEventsHandler = (handlerInput) => {
             hintText: 'Main Menu',
             backgroundImage: "https://hindoo.s3.amazonaws.com/images/intro-bg3.jpg",
             listItems,
+
             // headerBackButton: true
         }
         aplResponse.buildListImgHorRes(responseBuilder, data)

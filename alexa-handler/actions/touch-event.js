@@ -24,8 +24,10 @@ const TouchHandler = (handlerInput) => {
         let curContext = contexts[0];
         if (curContext === GC.CONTEXTS.MENU_ITEM) {
             if (argument === "vahanaSeva") return intents.VahanaSevaHandler(handlerInput)
+            if (argument === "thisMonthEvents") return intents.EventsHandler(handlerInput)
             else if (argument === "specialEvents") return intents.SpecialEventsHandler(handlerInput)
             else if (argument === "sundayActivities") return intents.SundayActivitiesHandler(handlerInput)
+            else if (argument === "poojaMaterials") return intents.PoojMaterialsHandler(handlerInput)
             else if (argument === "facilityRental") return intents.FacilityRentalHandler(handlerInput)
             else if (argument === "donation") return intents.DonationHandler(handlerInput)
             else if (argument === "aboutUs") return intents.AboutUsHandler(handlerInput)
@@ -35,6 +37,11 @@ const TouchHandler = (handlerInput) => {
         }
         else if (curContext === GC.CONTEXTS.FACILITY_RENTAL) {
             return intents.displayRentalInfo(handlerInput, argument)
+        }
+        else if (curContext === GC.CONTEXTS.ABOUT_US) {
+            if (argument === "deities") return intents.DeitiesHandler(handlerInput)
+            else if (argument === "committee") return intents.CommitteHandler(handlerInput)
+            else if (argument === "priests") return intents.PriestHandler(handlerInput)
         }
     }
 

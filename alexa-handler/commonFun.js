@@ -1,7 +1,7 @@
 // const AWS = require('aws-sdk');
-// const csv = require('csvtojson');
-// var path = require('path');
-// const moment = require('moment-timezone')
+const csv = require('csvtojson');
+var path = require('path');
+const moment = require('moment-timezone')
 
 // const SESConfig = {
 //   accessKeyId: process.env.AWS_ACCESS_KEY, 
@@ -29,16 +29,16 @@
 //   }
 // }
 
-// const getEventFromLocal = async () => {
-//   try {
-//     let csvFilePath = path.join(__dirname, 'gmsdc_events.csv');
-//     const jsonArray = await csv().fromFile(csvFilePath);
-//     return jsonArray;
-//   }
-//   catch(err){
-
-//   }
-// }
+const getEventFromLocal = async () => {
+  try {
+    let csvFilePath = path.join(__dirname, 'hindoo_events.csv');
+    const jsonArray = await csv().fromFile(csvFilePath);
+    return jsonArray;
+  }
+  catch (err) {
+    console.log('err', err);
+  }
+}
 
 const getValueBySlot = (slot) => {
   let value = slot && slot.resolutions && slot.resolutions.resolutionsPerAuthority &&
@@ -57,7 +57,7 @@ const getValueBySlot = (slot) => {
 //   let hours = curDate.diff(givenDate, 'hours');
 //   let minutes = curDate.diff(givenDate, 'minutes');
 //   let seconds = curDate.diff(givenDate, 'seconds');
-//   console.log(years + ' years ' + months + ' months ' + days + ' days ' + hours + ' hours ' + minutes + ' minutes ' + seconds + ' seconds'); 
+//   console.log(years + ' years ' + months + ' months ' + days + ' days ' + hours + ' hours ' + minutes + ' minutes ' + seconds + ' seconds');
 
 //   let dateStr = '';
 
@@ -74,6 +74,7 @@ const getValueBySlot = (slot) => {
 module.exports = {
   getValueBySlot,
   // getEventsFromBucket,
-  // getEventFromLocal,
+  getEventFromLocal,
   // generateDateString
 }
+

@@ -9,7 +9,12 @@
     "FACILITY_RENTAL": "facility-rental",
     "FACILITY_INFO": "facility-info",
     "DONATIONS": "donations",
-    "ABOUT_US": "about-us"
+    "ABOUT_US": "about-us",
+    "DEITIES": "deities",
+    "COMMITTES": "deities",
+    "PRIESTS": "priests",
+    "POOJA_MATERIALS": "pooja-materials",
+    "MONTH_EVENTS": "month-event"
   },
   "DATA": {
     "MENU_DATA": {
@@ -26,10 +31,6 @@
         {
           "name": "Special Events",
           "id": "specialEvents"
-        },
-        {
-          "name": "Panchang",
-          "id": "panchang"
         },
         {
           "name": "Sunday Activities",
@@ -225,6 +226,138 @@
         {
           "name": "Priests",
           "id": "priests"
+        }
+      ]
+    },
+    "DEITIES": {
+      "title": "DEITIES",
+      "temples": [
+        {
+          "name": "Balaji Temple",
+          "id": "balajiTemple",
+          "list": [
+            "Sri Venkateswara",
+            "Sri Padmavathi",
+            "Sri Andal",
+            "Sri Hanuman",
+            "Sri Durga",
+            "Sri Ganesha",
+            "Sri Navagragha",
+            "Sri Garuda"
+          ]
+        },
+        {
+          "name": "Shiva Temple",
+          "id": "shivaTemple",
+          "list": [
+            "Sri R malingeswara",
+            "Sri Parvathavardhini",
+            "Sri Ganesha",
+            "Sri Subramanya, Valli and Devasena",
+            "Sri Jnana Saraswathi",
+            "Sri Kanyaka Parmeswari",
+            "Sri Nagendra",
+            "Sri Kala Bhairava"
+          ]
+        }
+      ]
+    },
+    "COMMITTES": {
+      "title": "COMMITTEES",
+      "list": [
+        {
+          "name": "Executive Committee 2021-2022",
+          "id": "executiveCommittee"
+        },
+        {
+          "name": "Committee Chairs",
+          "id": "committeeChairs"
+        },
+        {
+          "name": "Past Presidents",
+          "id": "pastPresidents"
+        }
+      ]
+    },
+    "PRIESTS": {
+      "title": "PRIESTS",
+      "list": [
+        {
+          "name": "Sri Gopal Bhattar",
+          "role": "Chief Priest",
+          "imageUrl": "https://hindoo.s3.amazonaws.com/images/Gopal_Bhattar_priest.png",
+          "phone": "",
+          "email": "Gopal.Bhattar@HinduTempleofAtlanta.org"
+        },
+        {
+          "name": "Sri Srinivasa Sarma Adarasupally ",
+          "role": "Head Priest",
+          "imageUrl": "https://hindoo.s3.amazonaws.com/images/Sri_Srinivasa_Sarma_Adarasupally_priest.png",
+          "phone": "",
+          "email": "SrinivasaSarma.Adarasupally@HinduTempleofAtlanta.org"
+        },
+        {
+          "name": "Sri Pavan Kumar Kristapati",
+          "role": "",
+          "imageUrl": "https://hindoo.s3.amazonaws.com/images/Sri_Pavan_Kumar_Kristapati_priest.png",
+          "phone": "",
+          "email": "PavanKumar.Kristapati@HinduTempleofAtlanta.org"
+        },
+        {
+          "name": "Sri Ravi Shankar Boggaram",
+          "role": "",
+          "imageUrl": "https://hindoo.s3.amazonaws.com/images/Sri_Ravi_Shankar_Boggaram_priest.png",
+          "phone": "",
+          "email": "RaviShankar.Boggaram@HinduTempleofAtlanta.org"
+        },
+        {
+          "name": "Sri Murali Krishna Parasaram ",
+          "role": "",
+          "imageUrl": "https://hindoo.s3.amazonaws.com/images/Sri_Murali_Krishna_Parasaram_priest.png",
+          "phone": "",
+          "email": "MuraliKrishna.Parasaram@HinduTempleofAtlanta.org"
+        },
+        {
+          "name": "Sri Sivanaga Kumar Dusi ",
+          "role": "",
+          "imageUrl": "https://hindoo.s3.amazonaws.com/images/Sri_Sivanaga_Kumar_Dusi_priest.png",
+          "phone": "",
+          "email": "SivanagaKumar.Dusi@HinduTempleofAtlanta.org"
+        },
+        {
+          "name": "Sri Govardhanam Krishnamacharyulu ",
+          "role": "",
+          "imageUrl": "https://hindoo.s3.amazonaws.com/images/Sri_Srinivasa_Sarma_Adarasupally_priest.png",
+          "phone": "",
+          "email": "Govardhanam.Krishnamacharyulu@HinduTempleofAtlanta.org"
+        },
+        {
+          "name": "Sri Sunil Kumar Durgaraju ",
+          "role": "",
+          "imageUrl": "https://hindoo.s3.amazonaws.com/images/Sri_Sunil_Kumar_Durgaraju_priest.png",
+          "phone": "",
+          "email": "SunilKumar.Durgaraju@HinduTempleofAtlanta.org"
+        },
+        {
+          "name": "Sri Vedavyasacharyulu Nallan",
+          "role": "",
+          "imageUrl": "https://hindoo.s3.amazonaws.com/images/Sri_Vedavyasacharyulu_Nallan_priest.png",
+          "phone": "",
+          "email": "Vedavyasacharyulu.Nallan@HinduTempleofAtlanta.org"
+        },
+        {
+          "name": "Sri Bharath Yaddhanapudi",
+          "role": "",
+          "imageUrl": "https://hindoo.s3.amazonaws.com/images/Sri_Bharath_Yaddhanapudi_priest.png",
+          "phone": "",
+          "email": "Bharath.Yaddhanapudi@HinduTempleofAtlanta.org"
+        },
+        {
+          "name": "Sri Madras Keellapakam Shankar Subramanyam",
+          "role": "",
+          "imageUrl": "https://hindoo.s3.amazonaws.com/images/Sri_MKS_Subramanyam_priest.png",
+          "phone": "",
+          "email": "Subramanyam@HinduTempleofAtlanta.org"
         }
       ]
     }

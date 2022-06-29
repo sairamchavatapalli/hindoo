@@ -25,6 +25,7 @@ const DonationHandler = (handlerInput) => {
             primaryText: item.name,
             secondaryText: item.cost,
             imageUrl: item.imageUrl,
+            imageAspectRatio: 'round'
             // primaryAction: [
             //     {
             //         "type": "SendEvent",
@@ -43,6 +44,7 @@ const DonationHandler = (handlerInput) => {
             hintText: 'Go Back',
             backgroundImage: "https://hindoo.s3.amazonaws.com/images/intro-bg3.jpg",
             listItems,
+
             // headerBackButton: true
         }
         aplResponse.buildListImgHorRes(responseBuilder, data)

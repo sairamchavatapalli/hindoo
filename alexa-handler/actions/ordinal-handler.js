@@ -5,11 +5,13 @@ const menuOrdinal = (handlerInput, number) => {
   const { responseBuilder } = handlerInput;
   let speechText = `Sorry, invalid option. Please choose valid option or say "help" for help`
   if (number === 0) return intents.VahanaSevaHandler(handlerInput)
+  if (number === 1) return intents.EventsHandler(handlerInput)
   else if (number === 2) return intents.SpecialEventsHandler(handlerInput)
-  else if (number === 4) return intents.SundayActivitiesHandler(handlerInput)
-  else if (number === 6) return intents.FacilityRentalHandler(handlerInput)
-  else if (number === 7) return intents.DonationHandler(handlerInput)
-  else if (number === 8) return intents.AboutUsHandler(handlerInput)
+  else if (number === 3) return intents.SundayActivitiesHandler(handlerInput)
+  else if (number === 4) return intents.PoojMaterialsHandler(handlerInput)
+  else if (number === 5) return intents.FacilityRentalHandler(handlerInput)
+  else if (number === 6) return intents.DonationHandler(handlerInput)
+  else if (number === 7) return intents.AboutUsHandler(handlerInput)
 
   return responseBuilder
     .speak(speechText)
@@ -20,10 +22,10 @@ const menuOrdinal = (handlerInput, number) => {
 const aboutUsOrdinal = (handlerInput, number) => {
   const { responseBuilder } = handlerInput;
   let speechText = `Sorry, invalid option. Please choose valid option or say "help" for help`
-  if (number === 0) return intents.MembersHandler(handlerInput)
-  else if (number === 1) return intents.LeadershipHandler(handlerInput)
-  else if (number === 2) return intents.MentorsHandler(handlerInput)
-  else if (number === 3) return intents.HistoryHandler(handlerInput)
+  if (number === 0) return intents.DeitiesHandler(handlerInput)
+  else if (number === 1) return intents.CommitteHandler(handlerInput)
+  else if (number === 2) return intents.PriestHandler(handlerInput)
+
 
   return responseBuilder
     .speak(speechText)
@@ -57,8 +59,6 @@ const facilityOrdinal = (handlerInput, number) => {
     .reprompt(speechText)
     .getResponse();
 }
-
-
 
 const OrdinalHandler = (handlerInput) => {
   const { requestEnvelope, responseBuilder, attributesManager, Alexa } = handlerInput;

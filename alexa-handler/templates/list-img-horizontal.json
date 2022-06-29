@@ -58,7 +58,7 @@
                                             "secondaryText": "${data.secondaryText}",
                                             "tertiaryText": "${data.tertiaryText}",
                                             "imageSource": "${data.imageUrl}",
-                                            "imageAspectRatio": "round",
+                                            "imageAspectRatio": "${data.imageAspectRatio}",
                                             "primaryAction": "${data.primaryAction}"
                                         }
                                     ]

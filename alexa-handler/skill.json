@@ -87,11 +87,39 @@
                 },
                 {
                     "name": "ThisMonthEventsIntent",
-                    "slots": [],
+                    "slots": [
+                        {
+                            "name": "month",
+                            "type": "AMAZON.Month"
+                        },
+                        {
+                            "name": "date_ordinal",
+                            "type": "AMAZON.Ordinal"
+                        },
+                        {
+                            "name": "date_number",
+                            "type": "AMAZON.NUMBER"
+                        }
+                    ],
                     "samples": [
                         "this month events",
                         "month events",
-                        "current month events"
+                        "current month events",
+                        "{month} {date_number}",
+                        "{month} {date_ordinal}",
+                        "{month}",
+                        "on {date_ordinal}",
+                        "on {date_number}",
+                        "what is on the {date_number}",
+                        "show me the event on {date_number}",
+                        "show me the information for {date_number}",
+                        "take me to the event that is taking place on the {date_number}",
+                        "what is the event on {date_number} about",
+                        "what event is taking place on {month} {date_ordinal}",
+                        "what event is on {month} {date_ordinal}",
+                        "what event is on {date_ordinal}",
+                        "what is the event on {date_ordinal} about",
+                        "take me to the event that is taking place on the {date_ordinal}"
                     ]
                 },
                 {
@@ -100,13 +128,6 @@
                     "samples": [
                         "special events",
                         "what are special events"
-                    ]
-                },
-                {
-                    "name": "PanchangIntent",
-                    "slots": [],
-                    "samples": [
-                        "panchang"
                     ]
                 },
                 {
@@ -341,50 +362,6 @@
                                 "value": "yagashala",
                                 "synonyms": [
                                     "yagashala"
-                                ]
-                            }
-                        },
-                        {
-                            "name": {
-                                "value": "languageClasses",
-                                "synonyms": [
-                                    "Language Classes"
-                                ]
-                            }
-                        },
-                        {
-                            "name": {
-                                "value": "yogaClass",
-                                "synonyms": [
-                                    "Yoga Class",
-                                    "yoga classes"
-                                ]
-                            }
-                        },
-                        {
-                            "name": {
-                                "value": "danceClasses",
-                                "synonyms": [
-                                    "Dance Classes",
-                                    "Kuchipudi"
-                                ]
-                            }
-                        },
-                        {
-                            "name": {
-                                "value": "musicInstrument",
-                                "synonyms": [
-                                    "Music Instrument",
-                                    "Music Classes"
-                                ]
-                            }
-                        },
-                        {
-                            "name": {
-                                "value": "summerTutoring",
-                                "synonyms": [
-                                    "Summer Tutoring",
-                                    "Summer Classes"
                                 ]
                             }
                         }

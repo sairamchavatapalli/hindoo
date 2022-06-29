@@ -11,12 +11,15 @@ const { SpecialEventsHandler, } = require('./special-events');
 const { SundayActivitieInfoHandler, SundayActivitiesHandler, displayActivityInfo } = require('./sunday-activities');
 const { FacilityRentalHandler, FacilityRentalInfoHandler, displayRentalInfo } = require('./facility-rental');
 const { DonationHandler } = require('./donations');
-
-
+const { DeitiesHandler } = require('./deities');
+const { CommitteHandler } = require('./committe');
+const { PriestHandler } = require('./priests');
+const { PoojMaterialsHandler } = require('./pooja-materials');
+const { EventsHandler } = require('./month-events');
 
 
 module.exports = {
     LaunchHandler, NoHandler, MainMenuHandler, VahanaSevaHandler, CancelAndStopHandler, FallbackHandler,
     HelpHandler, RepeatHandler, AboutUsHandler, SpecialEventsHandler, SundayActivitieInfoHandler, SundayActivitiesHandler, displayActivityInfo
-    , FacilityRentalHandler, FacilityRentalInfoHandler, displayRentalInfo, DonationHandler
+    , FacilityRentalHandler, FacilityRentalInfoHandler, displayRentalInfo, DonationHandler, DeitiesHandler, CommitteHandler, PriestHandler, PoojMaterialsHandler, EventsHandler
 }
