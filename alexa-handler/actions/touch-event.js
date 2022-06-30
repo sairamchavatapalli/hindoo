@@ -24,7 +24,7 @@ const TouchHandler = (handlerInput) => {
         let curContext = contexts[0];
         if (curContext === GC.CONTEXTS.MENU_ITEM) {
             if (argument === "vahanaSeva") return intents.VahanaSevaHandler(handlerInput)
-            if (argument === "thisMonthEvents") return intents.EventsHandler(handlerInput)
+            else if (argument === "thisMonthEvents") return intents.askForDate(handlerInput)
             else if (argument === "specialEvents") return intents.SpecialEventsHandler(handlerInput)
             else if (argument === "sundayActivities") return intents.SundayActivitiesHandler(handlerInput)
             else if (argument === "poojaMaterials") return intents.PoojMaterialsHandler(handlerInput)

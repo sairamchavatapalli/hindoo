@@ -37,10 +37,10 @@ const MainMenuHandler = (handlerInput) => {
         let data = {
             title: menuData.title,
             hintText: menuData.list[0].name,
-            backgroundImage: "https://hindoo.s3.amazonaws.com/images/inro-bg1.jpg",
+            backgroundImage: "https://hindoo.s3.amazonaws.com/images/background-plain2.jpg",
             listItems,
             count: listItems.length,
-            listTitle: `Please find the main menu list. Choose one to know more..`
+            listTitle: `Sure, Here is the main menu. Choose one to more about it.`
         }
         aplResponse.buildListRes(responseBuilder, data)
         speechText = ''

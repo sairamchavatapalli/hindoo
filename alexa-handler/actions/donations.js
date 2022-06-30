@@ -9,7 +9,7 @@ const DonationHandler = (handlerInput) => {
     let contexts = sessionAttributes.contexts || []
 
     let speechText = `Thank you for being contributing, We have <break time = '0.15s'/>`;
-    let repromptText = ' Is there anything else i can help you?'
+    let repromptText = ' What do you want to know next?'
 
     let donationData = GC.DATA.DONATIONS
 
@@ -42,7 +42,7 @@ const DonationHandler = (handlerInput) => {
         let data = {
             title: donationData.title,
             hintText: 'Go Back',
-            backgroundImage: "https://hindoo.s3.amazonaws.com/images/intro-bg3.jpg",
+            backgroundImage: "https://hindoo.s3.amazonaws.com/images/intro-bg1.png",
             listItems,
 
             // headerBackButton: true

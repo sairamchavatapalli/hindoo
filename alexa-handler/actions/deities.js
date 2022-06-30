@@ -29,7 +29,7 @@ const DeitiesHandler = (handlerInput) => {
 
     if (handlerInput.hasAplSupport) {
         let data = {
-            bgImg: "https://hindoo.s3.amazonaws.com/images/intro-bg1.png",
+            bgImg: "https://d2o906d8ln7ui1.cloudfront.net/images/templates_v3/gridlist/GridListBackground_Light.png",
             title: deitiesData.title,
             text: text,
             ssmlText: speechText,

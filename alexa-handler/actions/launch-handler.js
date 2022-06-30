@@ -22,11 +22,11 @@ const LaunchHandler = (handlerInput) => {
 
     if (handlerInput.hasAplSupport) {
         let data = {
-            bgImg: "https://hindoo.s3.amazonaws.com/images/intro-bg1.png",
+            bgImg: "https://hindoo.s3.amazonaws.com/images/background-plain3.jpg",
             title: "Hindu Temple of Atlanta",
             text: text,
             ssmlText: speechText,
-            hintText: `Show main menu`
+            hintText: `Show Main Menu`
 
         }
         aplResponse.buildTextRes(responseBuilder, data)

@@ -38,7 +38,7 @@ const SundayActivitiesHandler = (handlerInput) => {
         let data = {
             title: sundayActivitiesData.title,
             hintText: sundayActivitiesData.list[0].name,
-            backgroundImage: "https://hindoo.s3.amazonaws.com/images/inro-bg1.jpg",
+            backgroundImage: "https://tech-alpha-sai.s3.amazonaws.com/images/bgImages/about-us-bg.jfif",
             listItems,
             count: listItems.length,
             listTitle: `Please find the sunday activities. Select one to know more.`
@@ -99,7 +99,7 @@ const displayActivityInfo = (handlerInput, activityName) => {
         if (handlerInput.hasAplSupport) {
 
             let data = {
-                bgImg: "https://hindoo.s3.amazonaws.com/images/intro-bg1.png",
+                bgImg: "https://d2o906d8ln7ui1.cloudfront.net/images/templates_v3/gridlist/GridListBackground_Light.png",
                 title: activityFound.name,
                 text: htmlText,
                 ssmlText: ssmlText,

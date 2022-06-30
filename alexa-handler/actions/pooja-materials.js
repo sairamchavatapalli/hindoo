@@ -19,7 +19,7 @@ const PoojMaterialsHandler = (handlerInput) => {
             title: "Hindu Temple of Atlanta",
             text: text,
             ssmlText: speechText,
-            hintText: `Show priests`
+            hintText: `Show Priests`
 
         }
         aplResponse.buildTextRes(responseBuilder, data)

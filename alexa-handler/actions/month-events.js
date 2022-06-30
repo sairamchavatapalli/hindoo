@@ -35,14 +35,14 @@ const showEventByDateAndMonth = async (handlerInput, month, date) => {
             aplResponse.buildPageRes(responseBuilder, data);
 
         }
-        contexts.unshift(GC.CONTEXTS.EVENT_FOUND)
+        contexts.unshift(GC.CONTEXTS.MONTH_EVENTS)
         sessionAttributes.contexts = contexts
     }
     else {
         speechText = `Sorry, there are not events on the provided date. Please change the date or visit our webisite `;
         speechText += repromptText
     }
-
+    delete sessionAttributes.eventData
     return responseBuilder
         .speak(speechText)
         .reprompt(repromptText)
@@ -59,7 +59,7 @@ const askForDate = (handlerInput) => {
         let curMonthStr = `on ${moment().format('MMMM')} ${moment().format('Do')}`;
         let data = {
 
-            bgImg: "https://gmsdcsai.s3.amazonaws.com/gmsdcImages/backGroundImages/Alexa-Events-Screen-1.jpg",
+            bgImg: "https://tech-alpha-sai.s3.amazonaws.com/images/bgImages/about-us-bg.jfif",
             text: speechText,
             hintText: curMonthStr,
 
@@ -106,5 +106,6 @@ const EventsHandler = (handlerInput) => {
 }
 
 module.exports = {
-    EventsHandler
+    EventsHandler,
+    askForDate
 }

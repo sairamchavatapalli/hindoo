@@ -150,6 +150,8 @@
                         "tell me more about {activityName}",
                         "show me more about {activityName}",
                         "{activityName}",
+                        "tell about {activityName}",
+                        "what is {activityName}",
                         "choose {activityName}",
                         "select {activityName}"
                     ]
@@ -185,6 +187,7 @@
                         "tell me more about {facilityName}",
                         "show me more about {facilityName}",
                         "{facilityName}",
+                        "what is {facilityName}",
                         "choose {facilityName}",
                         "select {facilityName}"
                     ]
@@ -194,9 +197,14 @@
                     "slots": [],
                     "samples": [
                         "donate",
+                        "donation",
+                        "how to donate",
+                        "how can i donate to you",
                         "what are the donations",
                         "types of donations",
                         "how to donate",
+                        "sponsors",
+                        "show sponsorship options",
                         "show me donations"
                     ]
                 },
@@ -206,6 +214,7 @@
                     "samples": [
                         "show about us",
                         "open about us",
+                        "can you tell about you",
                         "about us",
                         "tell about us"
                     ]
@@ -228,14 +237,19 @@
                         "committee",
                         "what are the committes there",
                         "tell about your trustess",
-                        "trusts"
+                        "trusts",
+                        "what committe you are maintaining"
                     ]
                 },
                 {
                     "name": "PriestsIntent",
                     "slots": [],
                     "samples": [
-                        "tell about priests",
+                        "tell about priest",
+                        "how many priest there",
+                        "who is chief priest",
+                        "show priest",
+                        "priest",
                         "priests"
                     ]
                 }
@@ -248,8 +262,8 @@
                             "name": {
                                 "value": "balaviharRegistration",
                                 "synonyms": [
-                                    "Balavihar Registration",
-                                    "Balavihar"
+                                    "bala vihar registration",
+                                    "Bala vihar"
                                 ]
                             }
                         },
@@ -259,7 +273,7 @@
                                 "synonyms": [
                                     "Returning student",
                                     "new sibling",
-                                    "Balavihar Registration Returning student new sibling"
+                                    "Bala vihar Registration Returning student new sibling"
                                 ]
                             }
                         },
@@ -267,7 +281,7 @@
                             "name": {
                                 "value": "balaviharAnnualDay",
                                 "synonyms": [
-                                    "Balavihar Annual day",
+                                    "Bala vihar Annual day",
                                     "Annual day"
                                 ]
                             }
@@ -276,9 +290,9 @@
                             "name": {
                                 "value": "balaviharDonations",
                                 "synonyms": [
-                                    "Balavihar Donations Books and CDs",
-                                    "Balavihar Donations",
-                                    "Balavihar Books and CDs"
+                                    "Bala vihar Donations Books and CDs",
+                                    "Bala vihar Donations",
+                                    "Bala vihar Books and CDs"
                                 ]
                             }
                         },
@@ -345,6 +359,7 @@
                                 "value": "akshayaHall",
                                 "synonyms": [
                                     "akshaya hall",
+                                    "akshay hall",
                                     "akshaya"
                                 ]
                             }
@@ -353,7 +368,8 @@
                             "name": {
                                 "value": "nityaKalyani",
                                 "synonyms": [
-                                    "nitya kalyani"
+                                    "nitya kalyani",
+                                    "nithya kalyani"
                                 ]
                             }
                         },

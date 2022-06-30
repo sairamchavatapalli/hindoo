@@ -42,7 +42,7 @@ const SpecialEventsHandler = (handlerInput) => {
         let data = {
             title: specialEventsData.title,
             hintText: 'Main Menu',
-            backgroundImage: "https://hindoo.s3.amazonaws.com/images/intro-bg3.jpg",
+            backgroundImage: "https://hindoo.s3.amazonaws.com/images/background-plain4.jpg",
             listItems,
 
             // headerBackButton: true

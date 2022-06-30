@@ -38,7 +38,7 @@ const FacilityRentalHandler = (handlerInput) => {
         let data = {
             title: facilityData.list[0].name,
             hintText: 'Go back',
-            backgroundImage: "https://hindoo.s3.amazonaws.com/images/inro-bg1.jpg",
+            backgroundImage: "https://tech-alpha-sai.s3.amazonaws.com/images/bgImages/about-us-bg.jfif",
             listItems,
             count: listItems.length,
             listTitle: `Hindu Temple of Atlanta offers different facilities, Pick one which suit your needs.`
@@ -87,7 +87,7 @@ const displayRentalInfo = (handlerInput, facilityName) => {
     let contexts = sessionAttributes.contexts || []
 
     let speechText = ``;
-    let repromptText = ' Is there anything do you want to know?'
+    let repromptText = ' How can i help you more?'
     let facilityData = GC.DATA.FACILITY_RENTAL.list
 
     let facilityFound = facilityData.find(data => data.id === facilityName);
@@ -98,7 +98,7 @@ const displayRentalInfo = (handlerInput, facilityName) => {
         if (handlerInput.hasAplSupport) {
 
             let data = {
-                bgImg: "https://hindoo.s3.amazonaws.com/images/intro-bg1.png",
+                bgImg: "https://d2o906d8ln7ui1.cloudfront.net/images/templates_v3/gridlist/GridListBackground_Light.png",
                 title: facilityFound.name,
                 text: htmlText,
                 ssmlText: ssmlText,

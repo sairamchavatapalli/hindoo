@@ -22,7 +22,7 @@ const VahanaSevaHandler = (handlerInput) => {
             image: "https://hindoo.s3.amazonaws.com/images/Gaja_Vahana.png",
             primaryText: text,
             ssmlText: speechText,
-            hintText: `Go back`
+            hintText: `Show Sponsorship Options`
         }
         aplResponse.buildBodyRes(responseBuilder, data)
         speechText = ''

@@ -11,13 +11,13 @@ const generateGridDs = (data) => {
                 "largeSourceUrl": null,
                 "sources": [
                     {
-                        "url": "https://d2o906d8ln7ui1.cloudfront.net/images/templates_v3/gridlist/GridListBackground_Light.png",
+                        "url": "https://hindoo.s3.amazonaws.com/images/background-plain2.jpg",
                         "size": "small",
                         "widthPixels": 0,
                         "heightPixels": 0
                     },
                     {
-                        "url": "https://d2o906d8ln7ui1.cloudfront.net/images/templates_v3/gridlist/GridListBackground_Light.png",
+                        "url": "https://hindoo.s3.amazonaws.com/images/background-plain2.jpg",
                         "size": "large",
                         "widthPixels": 0,
                         "heightPixels": 0

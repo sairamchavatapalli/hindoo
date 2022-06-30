@@ -9,6 +9,7 @@ const PriestHandler = (handlerInput) => {
 
 
     let speechText = 'Here are our priests. '
+    let repromptText = " What can i help you next?";
     let priestList = GC.DATA.PRIESTS;
     const length = priestList.list.length
     let listItems = [];
@@ -37,7 +38,7 @@ const PriestHandler = (handlerInput) => {
     sessionAttributes.contexts = contexts
     return responseBuilder
         .speak(speechText)
-        .reprompt(speechText)
+        .reprompt(repromptText)
         .getResponse()
 }
 
