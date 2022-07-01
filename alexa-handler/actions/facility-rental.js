@@ -36,8 +36,8 @@ const FacilityRentalHandler = (handlerInput) => {
     if (handlerInput.hasAplSupport) {
 
         let data = {
-            title: facilityData.list[0].name,
-            hintText: 'Go back',
+            title: facilityData.title,
+            hintText: facilityData.list[0].name,
             backgroundImage: "https://tech-alpha-sai.s3.amazonaws.com/images/bgImages/about-us-bg.jfif",
             listItems,
             count: listItems.length,

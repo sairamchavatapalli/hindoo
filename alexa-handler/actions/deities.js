@@ -17,14 +17,15 @@ const DeitiesHandler = (handlerInput) => {
     const length = deitiesData.temples.length
 
     deitiesData.temples.forEach((temple, i) => {
-        let deitiesName = temple.list.splice(3);
+        let deitiesName = temple.list.join(", ");
         if (i === length - 1) {
-            speechText += ` and ${temple.name} with deities ${deitiesName.join()}. `;
-            text += ` and ${temple.name} with deities ${deitiesName.join()}. <br><br> `
+            speechText += ` and ${temple.name} with deities ${deitiesName}. `;
+            text += ` and ${temple.name} with deities ${deitiesName}. <br><br> `
         }
-
-        speechText += ` ${temple.name} with deities ${deitiesName.join()}. `;
-        text += ` ${temple.name} with deities ${deitiesName.join()}. <br><br> `
+        else {
+            speechText += ` ${temple.name} with deities ${deitiesName}. `;
+            text += ` ${temple.name} with deities ${deitiesName}. <br><br> `
+        }
     })
 
     if (handlerInput.hasAplSupport) {
@@ -33,7 +34,7 @@ const DeitiesHandler = (handlerInput) => {
             title: deitiesData.title,
             text: text,
             ssmlText: speechText,
-            hintText: `Go Back`
+            hintText: `Show Priests`
 
         }
         aplResponse.buildTextRes(responseBuilder, data)

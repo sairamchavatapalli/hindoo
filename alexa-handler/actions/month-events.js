@@ -56,7 +56,7 @@ const askForDate = (handlerInput) => {
     let sessionAttributes = attributesManager.getSessionAttributes();
     let contexts = sessionAttributes.contexts || []
     if (handlerInput.hasAplSupport) {
-        let curMonthStr = `on ${moment().format('MMMM')} ${moment().format('Do')}`;
+        let curMonthStr = `On ${moment().format('MMMM')} ${moment().format('Do')}`;
         let data = {
 
             bgImg: "https://tech-alpha-sai.s3.amazonaws.com/images/bgImages/about-us-bg.jfif",

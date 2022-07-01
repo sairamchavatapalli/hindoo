@@ -28,7 +28,7 @@ const CommitteHandler = (handlerInput) => {
             title: committesData.title,
             text: speechText,
             ssmlText: speechText,
-            hintText: `Go Back`
+            hintText: `Show Deities`
 
         }
         aplResponse.buildTextRes(responseBuilder, data)
