@@ -6,7 +6,7 @@ const languageStrings = require('./localisation');
 // This request interceptor will log all incoming requests to this lambda
 const LoggingRequestInterceptor = {
     process(handlerInput) {
-       console.log(`Incoming request: ${JSON.stringify(handlerInput.requestEnvelope.request)}`);
+        console.log(`Incoming request: ${JSON.stringify(handlerInput.requestEnvelope.request)}`);
     }
 };
 
@@ -47,7 +47,7 @@ const LocalisationRequestInterceptor = {
 const interfaceSupportInterceptor = {
     process(handlerInput) {
         const { supportedInterfaces } = handlerInput.requestEnvelope.context.System.device;
-        handlerInput.hasAplSupport =  !!supportedInterfaces['Alexa.Presentation.APL'];
+        handlerInput.hasAplSupport = !!supportedInterfaces['Alexa.Presentation.APL'];
         handlerInput.hasAudioPlayerSupport = !!supportedInterfaces['AudioPlayer'];
         handlerInput.Alexa = Alexa
     }

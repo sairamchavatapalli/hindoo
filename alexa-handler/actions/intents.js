@@ -15,11 +15,19 @@ const { DeitiesHandler } = require('./deities');
 const { CommitteHandler } = require('./committe');
 const { PriestHandler } = require('./priests');
 const { PoojMaterialsHandler } = require('./pooja-materials');
-const { EventsHandler } = require('./month-events');
+const { EventsHandler, askForDate } = require('./month-events');
+const { AudioHandler } = require('./audio-handler');
+const { playMedia, displayMediaList, ResumeMediaHandler,
+    PauseMediaHandler, StartOverMediaHandler, PreviousMediaHandler,
+    NextMediaHandler, handlePreviousNextMedia, AudioPlayerEventHandler,
+    PlaybackControllerHandler, UnSupportedMediaCommandHandler } = require('./audio-helper')
 
 
 module.exports = {
     LaunchHandler, NoHandler, MainMenuHandler, VahanaSevaHandler, CancelAndStopHandler, FallbackHandler,
     HelpHandler, RepeatHandler, AboutUsHandler, SpecialEventsHandler, SundayActivitieInfoHandler, SundayActivitiesHandler, displayActivityInfo
-    , FacilityRentalHandler, FacilityRentalInfoHandler, displayRentalInfo, DonationHandler, DeitiesHandler, CommitteHandler, PriestHandler, PoojMaterialsHandler, EventsHandler
+    , FacilityRentalHandler, FacilityRentalInfoHandler, displayRentalInfo, DonationHandler, DeitiesHandler, CommitteHandler, PriestHandler, PoojMaterialsHandler, EventsHandler, askForDate,
+    playMedia, displayMediaList, ResumeMediaHandler, AudioHandler,
+    PauseMediaHandler, StartOverMediaHandler, PreviousMediaHandler, NextMediaHandler,
+    handlePreviousNextMedia, AudioPlayerEventHandler, PlaybackControllerHandler, UnSupportedMediaCommandHandler
 }

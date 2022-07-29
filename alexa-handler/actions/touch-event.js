@@ -43,6 +43,9 @@ const TouchHandler = (handlerInput) => {
             else if (argument === "committee") return intents.CommitteHandler(handlerInput)
             else if (argument === "priests") return intents.PriestHandler(handlerInput)
         }
+        else if (curContext === GC.CONTEXTS.AUDIO_MENU) {
+            return intents.playMedia(handlerInput, argument)
+        }
     }
 
     return responseBuilder

@@ -14,7 +14,8 @@
     "COMMITTES": "deities",
     "PRIESTS": "priests",
     "POOJA_MATERIALS": "pooja-materials",
-    "MONTH_EVENTS": "month-event"
+    "MONTH_EVENTS": "month-event",
+    "AUDIO_MENU": "audio-menu"
   },
   "DATA": {
     "MENU_DATA": {
@@ -47,6 +48,10 @@
         {
           "name": "Donation",
           "id": "donation"
+        },
+        {
+          "name": "Audio",
+          "id": "audio"
         },
         {
           "name": "About Us",
@@ -358,6 +363,16 @@
           "imageUrl": "https://hindoo.s3.amazonaws.com/images/Sri_MKS_Subramanyam_priest.png",
           "phone": "",
           "email": "Subramanyam@HinduTempleofAtlanta.org"
+        }
+      ]
+    },
+    "AUDIO_LIST": {
+      "title": "AUDIOS",
+      "list": [
+        {
+          "name": "GARUDAGAMANA TAVATELU",
+          "id": "garudagamanaTava",
+          "audioUrl": "https://hindoo.s3.amazonaws.com/audio/GARUDAGAMANA_TAVATELU.mp3"
         }
       ]
     }

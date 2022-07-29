@@ -12,7 +12,23 @@
                     "samples": []
                 },
                 {
-                    "name": "AMAZON.HelpIntent",
+                    "name": "AMAZON.NextIntent",
+                    "samples": []
+                },
+                {
+                    "name": "AMAZON.PreviousIntent",
+                    "samples": []
+                },
+                {
+                    "name": "AMAZON.PauseIntent",
+                    "samples": []
+                },
+                {
+                    "name": "AMAZON.ResumeIntent",
+                    "samples": []
+                },
+                {
+                    "name": "AMAZON.StartOverIntent",
                     "samples": []
                 },
                 {
@@ -252,6 +268,41 @@
                         "priest",
                         "priests"
                     ]
+                },
+                {
+                    "name": "AudioIntent",
+                    "slots": [
+                        {
+                            "name": "audio",
+                            "type": "audio"
+                        }
+                    ],
+                    "samples": [
+                        "what audio are available",
+                        "show me all audios",
+                        "audios",
+                        "music",
+                        "play some music",
+                        "can you play audio",
+                        "show me available audios",
+                        "do you have any videos",
+                        "start audio {audio}",
+                        "play audio {audio}",
+                        "show me available videos",
+                        "open {audio}",
+                        "start {audio}",
+                        "play {audio}"
+                    ]
+                },
+                {
+                    "name": "MoreIntent",
+                    "samples": [
+                        "more audios",
+                        "more videos",
+                        "show more",
+                        "show more audios",
+                        "show more videos"
+                    ]
                 }
             ],
             "types": [
@@ -378,6 +429,20 @@
                                 "value": "yagashala",
                                 "synonyms": [
                                     "yagashala"
+                                ]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "name": "audio",
+                    "values": [
+                        {
+                            "name": {
+                                "value": "garudagamanaTava",
+                                "synonyms": [
+                                    "GARUDAGAMANA TAVA",
+                                    "GARUDAGAMANA"
                                 ]
                             }
                         }

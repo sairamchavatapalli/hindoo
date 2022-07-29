@@ -46,6 +46,7 @@ const activityOrdinal = (handlerInput, number) => {
     .reprompt(speechText)
     .getResponse();
 }
+
 const facilityOrdinal = (handlerInput, number) => {
   const { responseBuilder } = handlerInput;
   let speechText = `Sorry, invalid option. Please choose valid option or say "help" for help`;
@@ -53,6 +54,20 @@ const facilityOrdinal = (handlerInput, number) => {
 
   let facility = facilityList[number];
   if (facility) return intents.displayRentalInfo(handlerInput, facility.id)
+
+  return responseBuilder
+    .speak(speechText)
+    .reprompt(speechText)
+    .getResponse();
+}
+
+const audiosOrdinal = (handlerInput, number) => {
+  const { responseBuilder } = handlerInput;
+  let speechText = `Sorry, invalid option. Please choose valid option or say "help" for help`;
+  let audioList = GC.DATA.AUDIO_LIST.list
+
+  let audio = audioList[number];
+  if (audio) return intents.playMedia(handlerInput, audio.id)
 
   return responseBuilder
     .speak(speechText)
@@ -76,6 +91,7 @@ const OrdinalHandler = (handlerInput) => {
     else if (curContext === GC.CONTEXTS.ABOUT_US) return aboutUsOrdinal(handlerInput, indexVal);
     else if (curContext === GC.CONTEXTS.SUNDAY_ACTIVITIES) return activityOrdinal(handlerInput, indexVal);
     else if (curContext === GC.CONTEXTS.FACILITY_RENTAL) return facilityOrdinal(handlerInput, indexVal);
+    else if (curContext === GC.CONTEXTS.AUDIO_MENU) return audiosOrdinal(handlerInput, indexVal);
 
   }
 

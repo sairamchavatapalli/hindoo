@@ -39,6 +39,26 @@ const TouchIntentHandler = {
     }
 };
 
+const AudioPlayerEventHandler = {
+    canHandle(handlerInput) {
+        return handlerInput.requestEnvelope.request.type.startsWith('AudioPlayer.');
+    },
+    handle(handlerInput) {
+        let intent = "AudioPlayerHandler"
+        return callAction(handlerInput, intent)
+    }
+}
+
+const PlaybackController = {
+    canHandle(handlerInput) {
+        return handlerInput.requestEnvelope.request.type.startsWith('PlaybackController.');
+    },
+    handle(handlerInput) {
+        let intent = "PlaybackControllerHandler"
+        return callAction(handlerInput, intent)
+    }
+}
+
 
 /* *
  * SessionEndedRequest notifies that a session was ended. This handler will be triggered when a currently open 
@@ -86,6 +106,8 @@ let skill = Alexa.SkillBuilders.custom()
         LaunchRequestHandler,
         IntentRequestHandler,
         TouchIntentHandler,
+        AudioPlayerEventHandler,
+        PlaybackController,
         SystemExceptionHandler,
         SessionEndedRequestHandler)
     .addErrorHandlers(
